@@ -1,6 +1,9 @@
 # Description
 Called when SCP-914 is activated.
 
+# Handler
+IEventHandlerSCP914Activate
+
 # Inputs/Outputs
 * `KnobSetting` knobSetting { get; set; }
 
