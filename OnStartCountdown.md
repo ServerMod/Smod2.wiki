@@ -16,7 +16,7 @@ Whether cancel the warhead countdown
 
 * `bool` isResumed { get; set; }
 
-Was the warhead countdown was resumed?
+Whether resume the warhead countdown
 
 * `bool` OpenDoorsAfter { get; set; }
 
