@@ -5,9 +5,9 @@ Called when a player attempts to set their nickname after joining. This will onl
 IEventHandlerNicknameSet
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player whose nickname is set
+The player whose nickname is set
 
 * `string` Nickname { get; set; }
 
