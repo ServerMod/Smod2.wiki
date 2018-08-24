@@ -1,6 +1,20 @@
 ## API Documents
 
 * [API](https://github.com/Grover-c13/Smod2/wiki/API)
+    * [Enum Lists](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists)
+        * [ItemType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#itemtype)
+        * [KnobSetting](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#knobsetting)
+        * [ElevatorType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#elevatortype)
+        * [ElevatorStatus](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#elevatorstatus)
+        * [PocketDimensionExitType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#pocketdimensionexittype)
+        * [DamageType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#damagetype)
+        * [UserRank](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#userrank)
+        * [AmmoType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#ammotype)
+        * [ROUND_END_STATUS](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#round_end_status)
+        * [AuthType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#authtype)
+        * [Team](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#team)
+        * [Role](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#role)
+
 * [Events](https://github.com/Grover-c13/Smod2/wiki/Events-List)
     * [Admin Events](https://github.com/Grover-c13/Smod2/wiki/Events-List#admin-events)
         * [OnAdminQuery](https://github.com/Grover-c13/Smod2/wiki/OnAdminQuery)
