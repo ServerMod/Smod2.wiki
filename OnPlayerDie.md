@@ -5,13 +5,13 @@ Called when a player dies.
 IEventHandlerPlayerDie
 
 # Inputs/Outputs
-* `Player` player { get; }
+* `Player` Player { get; }
 
-The player who gets killed
+The Player who gets killed
 
 * `Player` Killer { get; }
 
-The one who killed the player
+The Player who kills others
 
 * `bool` SpawnRagdoll { get; set; }
 
