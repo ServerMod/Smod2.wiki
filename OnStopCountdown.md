@@ -7,7 +7,7 @@ IEventHandlerWarheadStopCountdown
 # Inputs/Outputs
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) activator { get; }
 
-The player that activated the warhead
+The player who activates the warhead
 
 * `float` timeLeft { get; set; }
 
