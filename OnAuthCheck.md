@@ -5,15 +5,13 @@ Called when authentication is checked for.
 IEventHandlerAuthCheck
 
 # Inputs/Outputs
-* `Player` requester { get; set; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) requester { get; set; }
 
-The [Player](https://github.com/Grover-c13/Smod2/wiki/Player) that requested authentication
+The player who requests authentication
 
-* `AuthType` authType { get; set; }
+* [`AuthType`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#authtype) authType { get; set; }
 
 The type of authentication.
-
-Check [AuthType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#authtype)
 
 * `bool` allow { get; set; }
 
