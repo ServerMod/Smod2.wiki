@@ -7,11 +7,11 @@ In case the killer can't be passed, Killer will be null, so check for that befor
 IEventHandlerPlayerDie
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
 The Player who gets killed
 
-* `Player` Killer { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Killer { get; }
 
 The Player who kills others
 
@@ -19,7 +19,7 @@ The Player who kills others
 
 Whether the ragdoll of the dead will spawn
 
-* `DamageType` DamageTypeVar { get; set; }
+* [`DamageType`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#damagetype) DamageTypeVar { get; set; }
 
 The type of damage taken
 
