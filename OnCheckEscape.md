@@ -5,17 +5,17 @@ Called when a player is checking if they should escape (this is regardless of cl
 IEventHandlerCheckEscape
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who attempts to escape
+The player who attempts to escape
 
 * `bool` AllowEscape { get; set; }
 
 Whether allow the player to escape
 
-* `Role` ChangeRole { get; set; }
+* [`Role`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#role) ChangeRole { get; set; }
 
-The Role that the player will be changed to
+The role that the player will be changed to
 
 # Examples
 Need to be added
