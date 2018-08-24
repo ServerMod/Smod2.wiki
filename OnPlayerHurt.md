@@ -13,7 +13,7 @@ The player who takes damage
 
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Attacker { get; }
 
-The player who deals damage
+The attacker who damages the player
 
 * `float` Damage { get; set; }
 
