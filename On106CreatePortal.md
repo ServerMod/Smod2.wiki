@@ -7,7 +7,7 @@ IEventHandler106CreatePortal
 # Inputs/Outputs
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player of SCP-106
+The player of SCP-106
 
 * [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) Position { get; set; }
 
