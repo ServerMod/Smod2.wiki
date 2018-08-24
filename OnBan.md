@@ -5,13 +5,13 @@ Called when a player is banned
 IEventHandlerBan
 
 # Inputs/Outputs
-* `Player` player { get; set; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) player { get; set; }
 
-The [Player](https://github.com/Grover-c13/Smod2/wiki/Player) who is banned
+The player who is banned
 
-* `Player` admin { get; set; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) admin { get; set; }
 
-The [Player](https://github.com/Grover-c13/Smod2/wiki/Player)(admin) who bans others
+The admin who bans the player
 
 * `int` duration { get; set; }
 
