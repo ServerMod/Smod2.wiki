@@ -1,6 +1,9 @@
 # Description
 Called when the configs of SCPs are being set. This happens every round.
 
+# Handler
+IEventHandlerSetSCPConfig
+
 # Inputs/Outputs
 * `bool` Ban049 { get; set; }
 
