@@ -7,7 +7,7 @@ IEventHandlerAdminQuery
 # Inputs/Outputs
 * `Player` admin { get; set; }
 
-The player that queried the server
+The [Player](https://github.com/Grover-c13/Smod2/wiki/Player) that queried the server
 
 * `string` query { get; set; }
 
