@@ -1,23 +1,23 @@
 # Description
 Called when an admin queries the server.
 # Inputs/Outputs
-* `Player` admin
+* `Player` admin { get; set; }
 
 The player that queried the server
 
-* `string` query
+* `string` query { get; set; }
 
 The query
 
-* `string` output
+* `string` output { get; set; }
 
 The output of the query
 
-* `bool` handled
+* `bool` handled { get; set; }
 
 Was the query handled?
 
-* `bool` successful
+* `bool` successful { get; set; }
 
 Was the query successful?
 # Examples
