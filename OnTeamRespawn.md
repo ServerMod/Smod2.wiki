@@ -1,6 +1,9 @@
 # Description
 Called when players are being respawned.
 
+# Handler
+IEventHandlerTeamRespawn
+
 # Inputs/Outputs
 * `List<Player>` playerList { get; set; }
 
