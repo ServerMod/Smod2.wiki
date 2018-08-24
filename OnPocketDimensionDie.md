@@ -1,5 +1,7 @@
 # Description
-Called when a player enters the wrong way of Pocket Dimension. This happens before the player is killed.
+Called when a player enters the wrong way of Pocket Dimension. 
+
+This happens before the player is killed.
 
 # Handler
 IEventHandlerPocketDimensionDie
