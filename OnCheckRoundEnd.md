@@ -2,6 +2,10 @@
 Called when the game checks for a round end.
 
 # Inputs/Outputs
+* `Server` Server { get; }
+
+The Server instance
+
 * `Round` Round { get; }
 
 The Round instance
