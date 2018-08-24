@@ -14,4 +14,8 @@
     * [Player Events](https://github.com/Grover-c13/Smod2/wiki/Events-List#player-events)
     * [Server Round Events](https://github.com/Grover-c13/Smod2/wiki/Events-List#server-round-events)
     * [Team Events](https://github.com/Grover-c13/Smod2/wiki/Events-List#team-events)
+        * [OnDecideTeamRespawnQueue](https://github.com/Grover-c13/Smod2/wiki/OnDecideTeamRespawnQueue)
+        * [OnTeamRespawn](https://github.com/Grover-c13/Smod2/wiki/OnTeamRespawn)
+        * [OnSetRoleMaxHP](https://github.com/Grover-c13/Smod2/wiki/OnSetRoleMaxHP)
+        * [OnSetSCPConfig](https://github.com/Grover-c13/Smod2/wiki/OnSetSCPConfig)
 * [API]
