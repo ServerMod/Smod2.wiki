@@ -5,19 +5,19 @@ Called when SCP-914 is activated.
 IEventHandlerSCP914Activate
 
 # Inputs/Outputs
-* `KnobSetting` knobSetting { get; set; }
+* [`KnobSetting`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#knobsetting) knobSetting { get; set; }
 
-The player that queried the server
+The knob setting of SCP-914
 
 * `object[]` inputs { get; set; }
 
 The objects and players inside of the machine
 
-* `Vector` intake { get; set; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) intake { get; set; }
 
 The position of the intaken items and players
 
-* `Vector` outtake { get; set; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) outtake { get; set; }
 
 The position of the outtaken items and players
 # Examples
