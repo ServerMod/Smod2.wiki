@@ -1,6 +1,9 @@
 # Description
 Called when the server name is set.
 
+# Handler
+IEventHandlerSetServerName
+
 # Inputs/Outputs
 * `Server` Server { get; }
 
