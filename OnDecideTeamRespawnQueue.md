@@ -1,6 +1,9 @@
 # Description
 Called when the respawn queue is being decided.
 
+# Handler
+IEventHandlerDecideTeamRespawnQueue
+
 # Inputs/Outputs
 * `Team[]` teams { get; set; }
 
