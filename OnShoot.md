@@ -5,15 +5,17 @@ Called when a player shoots
 IEventHandlerShoot
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who shoots
+The player who shoots
 
-* `Player` Target { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Target { get; }
 
-The Player who gets shot
+The player who gets shot.
 
-* `DamageType` Weapon { get; }
+Return null if there's no one.
+
+* [`DamageType`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#damagetype) Weapon { get; }
 
 The weapon that the player uses
 
