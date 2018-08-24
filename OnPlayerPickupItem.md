@@ -5,15 +5,15 @@ Called when a player picks up an item.
 IEventHandlerPlayerPickupItem
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
 The Player who picks up
 
-* `Item` Item { get; set; }
+* [`Item`](https://github.com/Grover-c13/Smod2/wiki/Item) Item { get; set; }
 
 The Item that is picked up
 
-* `ItemType` ChangeTo { get; set; }
+* [`ItemType`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#itemtype) ChangeTo { get; set; }
 
 Change the item to other ItemType
 
