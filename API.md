@@ -1,4 +1,4 @@
-# [Enum Lists](https://github.com/Grover-c13/Smod2/wiki/Enum)
+# [Enum Lists](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists)
 # [Connection](https://github.com/Grover-c13/Smod2/wiki/Connection)
 # [Item](https://github.com/Grover-c13/Smod2/wiki/Item)
 # [Map](https://github.com/Grover-c13/Smod2/wiki/Map)
