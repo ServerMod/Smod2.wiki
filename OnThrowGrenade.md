@@ -5,15 +5,15 @@ Called after a player throws a grenade.
 IEventHandlerThrowGrenade
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
 The Player who throws a grenade
 
-* `ItemType` GrenadeType { get; }
+* [`ItemType`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#itemtype) GrenadeType { get; }
 
 The type of the grenade.
 
-* `Vector` Direction { get; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) Direction { get; }
 
 The direction the player throws it
 
