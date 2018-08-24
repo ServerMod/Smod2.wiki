@@ -1,5 +1,7 @@
 # Description
-Called when a player is hurt.
+Called before the player is going to take damage.
+
+In case the attacker can't be passed, attacker will be null (fall damage etc), so check for that before doing something.
 
 # Handler
 IEventHandlerPlayerHurt
