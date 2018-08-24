@@ -5,19 +5,19 @@ Called when a player enters Pocket Dimension.
 IEventHandlerPocketDimensionEnter
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who is teleported to Pocket Dimension
+The player who is teleported to Pocket Dimension
 
 * `float` Damage { get; set; }
 
 The damage dealed when the player enters Pocket Dimension
 
-* `Vector` LastPosition { get; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) LastPosition { get; }
 
 The last position before the player is teleported to Pocket Dimension
 
-* `Vector` TargetPosition { get; set; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) TargetPosition { get; set; }
 
 The target position that the player will be teleported to
 
