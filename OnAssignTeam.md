@@ -1,5 +1,5 @@
 # Description
-Called the first time player's team is assigned.
+Called when a team is picked for a player. Nothing is assigned to the player, but you can change what team the player will spawn as.
 
 # Handler
 IEventHandlerInitialAssignTeam
