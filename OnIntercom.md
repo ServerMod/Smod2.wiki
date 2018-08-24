@@ -11,7 +11,7 @@ The player who uses the intercom
 
 * `float` SpeechTime { get; set; }
 
-The time to speak
+The time left to speak
 
 * `float` CooldownTime { get; set; }
 
