@@ -9,11 +9,11 @@ IEventHandlerPlayerDie
 # Inputs/Outputs
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who gets killed
+The player who gets killed
 
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Killer { get; }
 
-The Player who kills others
+The player who kills others
 
 * `bool` SpawnRagdoll { get; set; }
 
