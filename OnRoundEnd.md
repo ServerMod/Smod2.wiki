@@ -5,17 +5,17 @@ Called when a round ends.
 IEventHandlerRoundEnd
 
 # Inputs/Outputs
-* `Server` Server { get; }
+* [`Server`](https://github.com/Grover-c13/Smod2/wiki/Server) Server { get; }
 
 The Server instance
 
-* `Round` Round { get; }
+* [`Round`](https://github.com/Grover-c13/Smod2/wiki/Round) Round { get; }
 
-The Round instance
+The current round
 
-* `ROUND_END_STATUS` status { get; }
+* [`ROUND_END_STATUS`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#round_end_status) status { get; }
 
-The Status instance
+The status when the round ends
 
 # Examples
 Need to be added
