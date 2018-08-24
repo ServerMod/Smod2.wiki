@@ -7,11 +7,11 @@ IEventHandlerPlayerDropItem
 # Inputs/Outputs
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who drops item
+The player who drops the item
 
 * [`Item`](https://github.com/Grover-c13/Smod2/wiki/Item) Item { get; set; }
 
-The Item that is dropped
+The item that is dropped
 
 * [`ItemType`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#itemtype) ChangeTo { get; set; }
 
