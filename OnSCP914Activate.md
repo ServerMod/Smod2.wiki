@@ -2,19 +2,19 @@
 Called when SCP-914 is activated.
 
 # Inputs/Outputs
-* `KnobSetting` knobSetting
+* `KnobSetting` knobSetting { get; set; }
 
 The player that queried the server
 
-* `object` inputs
+* `object[]` inputs { get; set; }
 
 The objects and players inside of the machine
 
-* `Vector` intake
+* `Vector` intake { get; set; }
 
 The position of the intaken items and players
 
-* `Vector` outtake
+* `Vector` outtake { get; set; }
 
 The position of the outtaken items and players
 # Examples
