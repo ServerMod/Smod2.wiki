@@ -19,6 +19,7 @@ Whether cancel the warhead countdown
 Was the warhead countdown was resumed?
 
 * `bool` OpenDoorsAfter { get; set; }
+
 Whether open the doors after starting countdown
 
 # Examples
