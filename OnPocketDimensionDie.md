@@ -7,9 +7,9 @@ This happens before the player is killed.
 IEventHandlerPocketDimensionDie
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who is about to die
+The player who is about to die
 
 * `bool` Die { get; set; }
 
