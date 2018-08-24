@@ -1,0 +1,8 @@
+* `bool` [Item.InWorld](https://github.com/Grover-c13/Smod2/wiki/Item.InWorld)
+* `ItemType` [Item.ItemType](https://github.com/Grover-c13/Smod2/wiki/Item.ItemType)
+* `void` [Item.Remove()](https://github.com/Grover-c13/Smod2/wiki/Item.Remove())
+* `void` [Item.Drop()](https://github.com/Grover-c13/Smod2/wiki/Item.Drop())
+* `Vector` [Item.GetPosition()](https://github.com/Grover-c13/Smod2/wiki/Item.GetPosition())
+* `void` [Item.SetPosition()](https://github.com/Grover-c13/Smod2/wiki/Item.SetPosition())
+* `void` [Item.SetKinematic()](https://github.com/Grover-c13/Smod2/wiki/Item.SetKinematic())
+* `bool` [Item.GetKinematic()](https://github.com/Grover-c13/Smod2/wiki/Item.GetKinematic())
