@@ -1,6 +1,9 @@
 # Description
 Called when a player is banned
 
+# Handler
+IEventHandlerBan
+
 # Inputs/Outputs
 * `Player` player { get; set; }
 
