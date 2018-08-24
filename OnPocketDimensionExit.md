@@ -5,11 +5,11 @@ Called when a player escapes from Pocket Dimension.
 IEventHandlerPocketDimensionExit
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who escapes
+The player who escapes
 
-* `Vector` ExitPosition { get; set; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) ExitPosition { get; set; }
 
 The position that the player will be teleported to
 
