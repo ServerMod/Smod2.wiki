@@ -5,11 +5,11 @@ Called when SCP-106 creates a portal.
 IEventHandler106CreatePortal
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
 The Player of SCP-106
 
-* `Vector` Position { get; set; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) Position { get; set; }
 
 The position of the portal
 
