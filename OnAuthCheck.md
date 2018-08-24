@@ -7,11 +7,13 @@ IEventHandlerAuthCheck
 # Inputs/Outputs
 * `Player` requester { get; set; }
 
-The player that requested authentication
+The [Player](https://github.com/Grover-c13/Smod2/wiki/Player) that requested authentication
 
 * `AuthType` authType { get; set; }
 
-The type of authentication
+The type of authentication.
+
+Check [AuthType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#authtype)
 
 * `bool` allow { get; set; }
 
