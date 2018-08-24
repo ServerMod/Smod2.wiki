@@ -5,9 +5,9 @@ Called when an admin queries the server.
 IEventHandlerAdminQuery
 
 # Inputs/Outputs
-* `Player` admin { get; set; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) admin { get; set; }
 
-The [Player](https://github.com/Grover-c13/Smod2/wiki/Player) that queried the server
+The player who queried the server
 
 * `string` query { get; set; }
 
