@@ -1,6 +1,9 @@
 # Description
 Called when the Warhead detonates.
 
+# Handler
+IEventHandlerWarheadDetonate
+
 # Inputs/Outputs
 None
 
