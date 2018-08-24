@@ -1,6 +1,9 @@
 # Description
 Called when a round ends.
 
+# Handler
+IEventHandlerRoundEnd
+
 # Inputs/Outputs
 * `Server` Server { get; }
 
