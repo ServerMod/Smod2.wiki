@@ -1,6 +1,9 @@
 # Description
 Called when the server is waiting for players.
 
+# Handler
+IEventHandlerWaitingForPlayers
+
 # Inputs/Outputs
 * `Server` Server { get; }
 
