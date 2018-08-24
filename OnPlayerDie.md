@@ -1,5 +1,6 @@
 # Description
-Called when a player dies.
+Called before a player is about to die.
+In case the killer can't be passed, Killer will be null, so check for that before doing something.
 
 # Handler
 IEventHandlerPlayerDie
