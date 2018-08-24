@@ -1,6 +1,9 @@
 # Description
 Called when the Warhead starts or is resumed.
 
+# Handler
+IEventHandlerWarheadStartCountdown
+
 # Inputs/Outputs
 * `Player` activator { get; }
 
