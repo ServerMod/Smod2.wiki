@@ -7,11 +7,11 @@ IEventHandlerPlayerPickupItem
 # Inputs/Outputs
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who picks up
+The player who picks up the item
 
 * [`Item`](https://github.com/Grover-c13/Smod2/wiki/Item) Item { get; set; }
 
-The Item that is picked up
+The item that is picked up
 
 * [`ItemType`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#itemtype) ChangeTo { get; set; }
 
