@@ -5,13 +5,13 @@ Called when a team is picked for a player. Nothing is assigned to the player, bu
 IEventHandlerInitialAssignTeam
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player whose team is assigned
+The player whose team is assigned
 
-* `Team` Team { get; set; }
+* [`Team`](https://github.com/Grover-c13/Smod2/wiki/Team) Team { get; set; }
 
-The Team assigned to the player
+The team assigned to the player
 
 # Examples
 Need to be added
