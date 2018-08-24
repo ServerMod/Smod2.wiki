@@ -1,15 +1,6 @@
+# [Enum Lists](https://github.com/Grover-c13/Smod2/wiki/Enum)
 # [Connection](https://github.com/Grover-c13/Smod2/wiki/Connection)
-* Connection.IpAddress
-* Connection.Disconnect()
 # [Item](https://github.com/Grover-c13/Smod2/wiki/Item)
-* Item.InWorld
-* Item.ItemType
-* Item.Remove()
-* Item.Drop()
-* Item.GetPosition()
-* Item.SetPosition(Vector pos)
-* Item.SetKinematic(bool doPhysics)
-* Item.GetKinematic()
 # [Map](https://github.com/Grover-c13/Smod2/wiki/Map)
 # [Door](https://github.com/Grover-c13/Smod2/wiki/Door)
 # [Elevator](https://github.com/Grover-c13/Smod2/wiki/Elevator)
