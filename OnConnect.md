@@ -2,7 +2,7 @@
 Called before players are created.
 
 # Inputs/Outputs
-* `Connection` Connection
+* `Connection` Connection { get; }
 
 The Connection instance
 
