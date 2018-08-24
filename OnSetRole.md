@@ -1,5 +1,5 @@
 # Description
-Called when a player's role gets changed.
+Called when a player's role gets changed, at any point in the game.
 
 # Handler
 IEventHandlerSetRole
