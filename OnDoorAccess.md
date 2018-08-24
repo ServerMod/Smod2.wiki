@@ -5,13 +5,13 @@ Called when a player attempts to access a door that requires perms.
 IEventHandlerDoorAccess
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who attempts to access the door
+The player who attempts to access the door
 
-* `Door` Door { get; }
+* [`Door`](https://github.com/Grover-c13/Smod2/wiki/Door) Door { get; }
 
-The Door that is accessed
+The door that is accessed
 
 * `bool` Allow { get; set; }
 
