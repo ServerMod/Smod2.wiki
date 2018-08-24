@@ -1,6 +1,9 @@
 # Description
 Called when authentication is checked for.
 
+# Handler
+IEventHandlerAuthCheck
+
 # Inputs/Outputs
 * `Player` requester { get; set; }
 
