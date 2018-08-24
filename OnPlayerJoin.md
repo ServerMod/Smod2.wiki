@@ -1,5 +1,5 @@
 # Description
-Called when a player joins the server.
+Called when a player joins and is initialised.
 
 # Handler
 IEventHandlerPlayerJoin
