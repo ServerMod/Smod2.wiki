@@ -5,13 +5,13 @@ Called when a player presses the button to contain SCP-106.
 IEventHandlerContain106
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who presses the button
+The player who presses the button
 
-* `Player[]` SCP106s { get; }
+* [`Player[]`](https://github.com/Grover-c13/Smod2/wiki/Player) SCP106s { get; }
 
-The Player(s) of SCP-106(s)
+The player(s) of SCP-106(s)
 
 * `bool` ActivateContainment { get; set; }
 
