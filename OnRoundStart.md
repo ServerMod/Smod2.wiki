@@ -1,6 +1,9 @@
 # Description
 Called when a round starts.
 
+# Handler
+IEventHandlerRoundStart
+
 # Inputs/Outputs
 * `Server` Server { get; }
 
