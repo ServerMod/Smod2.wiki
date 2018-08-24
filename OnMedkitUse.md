@@ -5,9 +5,9 @@ Called when a player uses Medkit
 IEventHandlerMedkitUse
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who uses Medkit
+The player who uses Medkit
 
 * `int` RecoverHealth { get; set; }
 
