@@ -5,12 +5,13 @@ Called when players are being respawned.
 IEventHandlerTeamRespawn
 
 # Inputs/Outputs
-* `List<Player>` playerList { get; set; }
+* [`List<Player>`](https://github.com/Grover-c13/Smod2/wiki/Player) playerList { get; set; }
 
 List of players
 
 * `bool` spawnChaos { get; set; }
 
-Are Chaos Insurgency being spawned?
+Whether spawn CI or MTF
+
 # Examples
 Need to be added
