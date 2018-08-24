@@ -5,7 +5,7 @@ Called when the Warhead starts or is resumed.
 IEventHandlerWarheadStartCountdown
 
 # Inputs/Outputs
-* `Player` activator { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) activator { get; }
 
 The player that activated the warhead
 
