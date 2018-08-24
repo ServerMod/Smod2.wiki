@@ -57,4 +57,4 @@
         * [OnTeamRespawn](https://github.com/Grover-c13/Smod2/wiki/OnTeamRespawn)
         * [OnSetRoleMaxHP](https://github.com/Grover-c13/Smod2/wiki/OnSetRoleMaxHP)
         * [OnSetSCPConfig](https://github.com/Grover-c13/Smod2/wiki/OnSetSCPConfig)
-* [API]
+* [API](https://github.com/Grover-c13/Smod2/wiki/API)
