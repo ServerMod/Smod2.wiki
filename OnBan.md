@@ -7,11 +7,11 @@ IEventHandlerBan
 # Inputs/Outputs
 * `Player` player { get; set; }
 
-The player that was banned
+The [Player](https://github.com/Grover-c13/Smod2/wiki/Player) who is banned
 
 * `Player` admin { get; set; }
 
-The admin that banned the player
+The [Player](https://github.com/Grover-c13/Smod2/wiki/Player)(admin) who bans others
 
 * `int` duration { get; set; }
 
