@@ -5,27 +5,27 @@ Called when a player's ragdoll is spawned
 IEventHandlerSpawnRagdoll
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who owns the ragdoll
+The player who owns the ragdoll
 
-* `Role` Role { get; set; }
+* [`Role`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#role) Role { get; set; }
 
-The Role of the ragdoll
+The role of the ragdoll
 
-* `Vector` Position { get; set; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) Position { get; set; }
 
 The position of the ragdoll
 
-* `Vector` Rotation { get; set; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) Rotation { get; set; }
 
 The rotation of the ragdoll
 
-* `Player` Attacker { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Attacker { get; }
 
-The Player who kills the player
+The attacker who kills the player
 
-* `DamageType` DamageType { get; set; }
+* [`DamageType`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#damagetype) DamageType { get; set; }
 
 The death cause of the ragdoll
 
