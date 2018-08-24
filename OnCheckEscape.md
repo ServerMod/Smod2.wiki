@@ -1,5 +1,5 @@
 # Description
-Called when a player attempts to escape.
+Called when a player is checking if they should escape (this is regardless of class).
 
 # Handler
 IEventHandlerCheckEscape
