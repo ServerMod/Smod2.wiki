@@ -1,5 +1,5 @@
 # Description
-Called when the scene is changed.
+Same as SceneChanged() in Unity. Called when the scene is changed.
 
 # Handler
 IEventHandlerSceneChanged
