@@ -5,9 +5,9 @@ Called when a player uses the intercom.
 IEventHandlerIntercom
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who uses the intercom
+The player who uses the intercom
 
 * `float` SpeechTime { get; set; }
 
