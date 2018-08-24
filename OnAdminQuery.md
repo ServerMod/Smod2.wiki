@@ -20,3 +20,5 @@ Was the query handled?
 * `bool` successful
 
 Was the query successful?
+# Examples
+Need to be added
