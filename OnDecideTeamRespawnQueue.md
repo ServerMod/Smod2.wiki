@@ -2,7 +2,7 @@
 Called when the respawn queue is being decided.
 
 # Inputs/Outputs
-* `Team` teams
+* `Team[]` teams
 
 The teams in the respawn queue
 # Examples
