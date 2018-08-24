@@ -5,15 +5,15 @@ Called when a player presses the button of an elevator.
 IEventHandlerElevatorUse
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who presses the button
+The player who presses the button
 
-* `Elevator` Elevator { get; }
+* [`Elevator`](https://github.com/Grover-c13/Smod2/wiki/Elevator) Elevator { get; }
 
-The Elevator that is activated
+The elevator that is activated
 
-* `Vector` ElevatorPosition { get; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) ElevatorPosition { get; }
 
 The position of the elevator
 
