@@ -5,19 +5,19 @@ Called when a player is hurt.
 IEventHandlerPlayerHurt
 
 # Inputs/Outputs
-* `Player` player { get; }
+* `Player` Player { get; }
 
 The Player who takes damage
 
-* `Player` attacker { get; }
+* `Player` Attacker { get; }
 
 The Player who deals damage
 
-* `float` damage { get; set; }
+* `float` Damage { get; set; }
 
 The amount of damage the player takes
 
-* `DamageType` damageType { get; set; }
+* `DamageType` DamageType { get; set; }
 
 The type of damage taken
 
