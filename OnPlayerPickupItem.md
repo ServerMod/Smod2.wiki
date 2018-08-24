@@ -5,7 +5,7 @@ Called when a player picks up an item.
 IEventHandlerPlayerPickupItem
 
 # Inputs/Outputs
-* `Player` player { get; }
+* `Player` Player { get; }
 
 The Player who picks up
 
