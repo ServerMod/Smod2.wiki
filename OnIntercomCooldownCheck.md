@@ -11,7 +11,9 @@ The Player who attempts to use the intercom
 
 * `float` CurrentCooldown { get; set; }
 
-The current cooldown time. If it's more than zero, the player can't use the intercom.
+The current cooldown time. 
+
+If it's more than zero, then the player can't use the intercom.
 
 # Examples
 Need to be added
