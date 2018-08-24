@@ -7,7 +7,7 @@ IEventHandlerPocketDimensionExit
 # Inputs/Outputs
 * `Player` Player { get; }
 
-The Player who attempts to use the intercom
+The Player who escapes
 
 * `Vector` ExitPosition { get; set; }
 
