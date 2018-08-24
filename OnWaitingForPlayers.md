@@ -5,7 +5,7 @@ Called when the server is waiting for players.
 IEventHandlerWaitingForPlayers
 
 # Inputs/Outputs
-* `Server` Server { get; }
+* [`Server`](https://github.com/Grover-c13/Smod2/wiki/Server) Server { get; }
 
 The Server instance
 
