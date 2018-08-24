@@ -5,17 +5,17 @@ Called when a player is cured by SCP-049.
 IEventHandlerInfected
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who is infected
+The player who is infected
 
 * `float` Damage { get; set; }
 
 The damage dealed to the player
 
-* `Player` Attacker { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Attacker { get; }
 
-The Player of SCP-049
+The player of SCP-049
 
 * `float` InfectTime { get; set; }
 
