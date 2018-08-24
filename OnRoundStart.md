@@ -5,7 +5,7 @@ Called when a round starts.
 IEventHandlerRoundStart
 
 # Inputs/Outputs
-* `Server` Server { get; }
+* [`Server`](https://github.com/Grover-c13/Smod2/wiki/Server) Server { get; }
 
 The Server instance
 
