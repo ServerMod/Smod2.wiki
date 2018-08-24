@@ -13,7 +13,7 @@ The player who gets killed
 
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Killer { get; }
 
-The player who kills others
+The killer who kills the player
 
 * `bool` SpawnRagdoll { get; set; }
 
