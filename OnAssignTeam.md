@@ -9,7 +9,7 @@ IEventHandlerInitialAssignTeam
 
 The player whose team is assigned
 
-* [`Team`](https://github.com/Grover-c13/Smod2/wiki/Team) Team { get; set; }
+* [`Team`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#team) Team { get; set; }
 
 The team assigned to the player
 
