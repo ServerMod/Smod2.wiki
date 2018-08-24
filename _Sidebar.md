@@ -1,5 +1,6 @@
 ## API Documents
 
+* [API](https://github.com/Grover-c13/Smod2/wiki/API)
 * [Events](https://github.com/Grover-c13/Smod2/wiki/Events-List)
     * [Admin Events](https://github.com/Grover-c13/Smod2/wiki/Events-List#admin-events)
         * [OnAdminQuery](https://github.com/Grover-c13/Smod2/wiki/OnAdminQuery)
@@ -57,4 +58,3 @@
         * [OnTeamRespawn](https://github.com/Grover-c13/Smod2/wiki/OnTeamRespawn)
         * [OnSetRoleMaxHP](https://github.com/Grover-c13/Smod2/wiki/OnSetRoleMaxHP)
         * [OnSetSCPConfig](https://github.com/Grover-c13/Smod2/wiki/OnSetSCPConfig)
-* [API](https://github.com/Grover-c13/Smod2/wiki/API)
