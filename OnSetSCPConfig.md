@@ -47,21 +47,23 @@ Max amount of SCP-096 that can be spawned in randomly
 
 * `int` SCP106amount { get; set; }
 
-Max amount of SCP-173 that can be spawned in randomly
+Max amount of SCP-106 that can be spawned in randomly
 
 * `int` SCP173amount { get; set; }
 
-Max amount of SCP-457 that can be spawned in randomly
+Max amount of SCP-173 that can be spawned in randomly
 
 * `int` SCP457amount { get; set; }
 
-Max amount of SCP-939-53 that can be spawned in randomly
+Max amount of SCP-457 that can be spawned in randomly
 
 * `int` SCP939_53amount { get; set; }
 
-Max amount of SCP-939-89 that can be spawned in randomly
+Max amount of SCP-939-53 that can be spawned in randomly
 
 * `int` SCP939_89amount { get; set; }
+
+Max amount of SCP-939-89 that can be spawned in randomly
 
 # Examples
 Need to be added
