@@ -9,11 +9,11 @@ IEventHandlerPlayerHurt
 # Inputs/Outputs
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player who takes damage
+The player who takes damage
 
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Attacker { get; }
 
-The Player who deals damage
+The player who deals damage
 
 * `float` Damage { get; set; }
 
