@@ -5,9 +5,9 @@ Called when a player disconnects.
 IEventHandlerDisconnect
 
 # Inputs/Outputs
-* `Connection` Connection { get; }
+* [`Connection`](https://github.com/Grover-c13/Smod2/wiki/Connection) Connection { get; }
 
-The Connection of the player
+The connection of the player
 
 # Examples
 Need to be added
