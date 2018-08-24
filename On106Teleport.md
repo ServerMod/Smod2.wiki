@@ -5,11 +5,11 @@ Called when SCP-106 teleports through portals.
 IEventHandler106Teleport
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
-The Player of SCP-106
+The player of SCP-106
 
-* `Vector` Position { get; set; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) Position { get; set; }
 
 The position that SCP-106 will be teleported to
 
