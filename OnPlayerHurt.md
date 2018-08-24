@@ -7,11 +7,11 @@ In case the attacker can't be passed, attacker will be null (fall damage etc), s
 IEventHandlerPlayerHurt
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
 The Player who takes damage
 
-* `Player` Attacker { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Attacker { get; }
 
 The Player who deals damage
 
@@ -19,7 +19,7 @@ The Player who deals damage
 
 The amount of damage the player takes
 
-* `DamageType` DamageType { get; set; }
+* [`DamageType`](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#damagetype) DamageType { get; set; }
 
 The type of damage taken
 
