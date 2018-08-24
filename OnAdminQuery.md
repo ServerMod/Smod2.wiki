@@ -1,5 +1,9 @@
 # Description
 Called when an admin queries the server.
+
+# Handler
+IEventHandlerAdminQuery
+
 # Inputs/Outputs
 * `Player` admin { get; set; }
 
