@@ -1,6 +1,9 @@
 # Description
 Called when a player disconnects.
 
+# Handler
+IEventHandlerDisconnect
+
 # Inputs/Outputs
 * `Connection` Connection { get; }
 
