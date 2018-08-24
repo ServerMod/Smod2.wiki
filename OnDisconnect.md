@@ -7,7 +7,7 @@ IEventHandlerDisconnect
 # Inputs/Outputs
 * `Connection` Connection { get; }
 
-The Connection instance
+The Connection of the player
 
 # Examples
 Need to be added
