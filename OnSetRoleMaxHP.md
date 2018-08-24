@@ -2,11 +2,11 @@
 Called when a role is having it's maximum HP set.
 
 # Inputs/Outputs
-* `Role` role
+* `Role` role { get; }
 
 The role having it's HP set
 
-* `int` maxHP
+* `int` maxHP { get; set; }
 
 The max HP being set
 # Examples
