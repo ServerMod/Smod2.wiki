@@ -1,5 +1,5 @@
 # Description
-Called when a player is spawned.
+Called when a player spawns into the world.
 
 # Handler
 IEventHandlerSpawn
@@ -7,7 +7,7 @@ IEventHandlerSpawn
 # Inputs/Outputs
 * `Player` Player { get; }
 
-The Player who is spawned
+The Player who spawns
 
 * `Vector` SpawnPos { get; set; }
 
