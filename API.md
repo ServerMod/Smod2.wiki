@@ -1,0 +1,22 @@
+# [Connection](https://github.com/Grover-c13/Smod2/wiki/Connection)
+* Connection.IpAddress
+* Connection.Disconnect()
+# [Item](https://github.com/Grover-c13/Smod2/wiki/Item)
+* Item.InWorld
+* Item.ItemType
+* Item.Remove()
+* Item.Drop()
+* Item.GetPosition()
+* Item.SetPosition(Vector pos)
+* Item.SetKinematic(bool doPhysics)
+* Item.GetKinematic()
+# [Map](https://github.com/Grover-c13/Smod2/wiki/Map)
+# [Door](https://github.com/Grover-c13/Smod2/wiki/Door)
+# [Elevator](https://github.com/Grover-c13/Smod2/wiki/Elevator)
+# [Player](https://github.com/Grover-c13/Smod2/wiki/Player)
+# [Round](https://github.com/Grover-c13/Smod2/wiki/Round)
+# [RoundStats](https://github.com/Grover-c13/Smod2/wiki/RoundStats)
+# [Server](https://github.com/Grover-c13/Smod2/wiki/Server)
+# [TeamRole](https://github.com/Grover-c13/Smod2/wiki/TeamRole)
+# [UserGroup](https://github.com/Grover-c13/Smod2/wiki/UserGroup)
+# [Vector](https://github.com/Grover-c13/Smod2/wiki/Vector)
