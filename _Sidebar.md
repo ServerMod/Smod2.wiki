@@ -14,7 +14,6 @@
         * [AuthType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#authtype)
         * [Team](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#team)
         * [Role](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#role)
-    * [Enum Lists](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists)
     * [Connection](https://github.com/Grover-c13/Smod2/wiki/Connection)
     * [Item](https://github.com/Grover-c13/Smod2/wiki/Item)
     * [Map](https://github.com/Grover-c13/Smod2/wiki/Map)
