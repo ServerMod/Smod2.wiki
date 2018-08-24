@@ -7,15 +7,15 @@ IEventHandlerPlayerHurt
 # Inputs/Outputs
 * `Player` player { get; }
 
-The player that took damage
+The Player who takes damage
 
 * `Player` attacker { get; }
 
-The player/source of the damage
+The Player who deals damage
 
 * `float` damage { get; set; }
 
-The amount of damage the player took
+The amount of damage the player takes
 
 * `DamageType` damageType { get; set; }
 
