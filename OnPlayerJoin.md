@@ -5,7 +5,7 @@ Called when a player joins and is initialised.
 IEventHandlerPlayerJoin
 
 # Inputs/Outputs
-* `Player` player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) player { get; }
 
 The Player who joins
 
