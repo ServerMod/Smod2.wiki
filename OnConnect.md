@@ -1,6 +1,9 @@
 # Description
 Called before players are created.
 
+# Handler
+IEventHandlerConnect
+
 # Inputs/Outputs
 * `Connection` Connection { get; }
 
