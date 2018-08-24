@@ -1,6 +1,9 @@
 # Description
 Called when the Warhead countdown is cancelled.
 
+# Handler
+IEventHandlerWarheadStopCountdown
+
 # Inputs/Outputs
 * `Player` activator { get; }
 
