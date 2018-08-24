@@ -5,11 +5,11 @@ Called when a player spawns into the world.
 IEventHandlerSpawn
 
 # Inputs/Outputs
-* `Player` Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
 The Player who spawns
 
-* `Vector` SpawnPos { get; set; }
+* [`Vector`](https://github.com/Grover-c13/Smod2/wiki/Vector) SpawnPos { get; set; }
 
 The position that the player will spawn at
 
