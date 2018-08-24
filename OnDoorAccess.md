@@ -1,5 +1,5 @@
 # Description
-Called when a player attempts to access a door.
+Called when a player attempts to access a door that requires perms.
 
 # Handler
 IEventHandlerDoorAccess
