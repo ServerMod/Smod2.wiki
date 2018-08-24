@@ -1,5 +1,5 @@
 # Description
-Called when a player's nickname is set.
+Called when a player attempts to set their nickname after joining. This will only be called once per game join.
 
 # Handler
 IEventHandlerNicknameSet
