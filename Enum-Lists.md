@@ -75,6 +75,7 @@
 * P90
 * MP7
 * LOGICER
+* RAGDOLLLESS
 
 # UserRank
 * ADMIN = 5
