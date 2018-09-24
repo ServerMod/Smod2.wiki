@@ -11,9 +11,9 @@
 
 **Styling info:**
 
-Crossed out config options are removed, unless otherwise specified in the description.
+~~Crossed out~~ config options are removed, unless otherwise specified in the description.
 
-Bolded config options are ones that are in the vanilla game.
+**Bolded** config options are ones that are in the vanilla game.
 
 ### General
 Config Option | Value Type | Default Value | Description
