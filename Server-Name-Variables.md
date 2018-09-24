@@ -1,4 +1,6 @@
-## Currently supported variables (place in your servers name):
+**You can place these variables in your server name to have live information about your server.**
+
+## Variables:
 - `$player_count` - (current number of connected players) EG: "$player_count playing!"
 - `$port` - (the port of the current server) EG: "Welcome to SCPServer.com:$port"
 - `$ip` - (the ip of the server) EG: "Welcome to SCPServer.com [$ip:$port]"
@@ -22,6 +24,6 @@
 - `$scp_kills` - number of people killed by scps.
 - `$warhead_detonated` - prints ☢ WARHEAD DETONATED ☢ if its gone off.
 
-#### Example:
+## Example:
 
 ![player count](https://user-images.githubusercontent.com/1520101/36029888-04689b5c-0de0-11e8-81cd-b1d458caf7e9.png)
