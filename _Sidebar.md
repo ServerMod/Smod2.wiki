@@ -3,7 +3,7 @@
     * [Windows](https://github.com/Grover-c13/Smod2/wiki/ServerMod-Installation-(Windows))
     * [Linux](https://github.com/Grover-c13/Smod2/wiki/ServerMod-Installation-(Linux))
 * Config
-* Server name variables
+* [Server Name Variables](https://github.com/Grover-c13/Smod2/wiki/Server-Name-Variables)
 * Commands
 
 ## API Documents
