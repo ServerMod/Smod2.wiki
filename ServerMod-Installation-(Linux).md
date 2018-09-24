@@ -24,3 +24,20 @@ steamcmd +login anonymous +force_install_dir /enter/absolute/path/here +app_upda
 3. I also included the base game downloads so you can quickly switch to the unmodded game while ServerMod is outdated after a game update by removing the `#` in front of the line. Only use one line at a time or you may have trouble.
 
 5. Run the script file using `sh update.sh`. If there is an error you may have to make it executable by using `chmod 777 update.sh` or if you are using FileZilla, right click on the script and give it all file permissions.
+
+6. Start the server by running `mono Multiadmin.exe` or alternatively making a file called `start.sh` containing `screen -S scpserver mono MultiAdmin.exe` to run it in a screen. In this case start the server by running `sh start.sh`.
+
+* Config files will be located in `~/.config/SCP Secret Laboratory/`
+
+### Updating the server:
+
+#### Via Steam:
+Run `sh update.sh`.
+
+#### Manually:
+
+If you wish to only update ServerMod and not the game or want to use a different ServerMod version than the one available on the Steam branch you can install it manually.
+
+1. Download the dll files from a release in the [Releases Tab](https://github.com/Grover-c13/Smod2/releases).
+
+2. Place the dll files in your `SCPSL_Data/Managed` folder.
