@@ -1,3 +1,10 @@
+## Server hosting guides
+* Installation
+    * [Windows](https://github.com/Grover-c13/Smod2/wiki/ServerMod-Installation-(Windows))
+* Config
+* Server name variables
+* Commands
+
 ## API Documents
 
 * [API](https://github.com/Grover-c13/Smod2/wiki/API)
