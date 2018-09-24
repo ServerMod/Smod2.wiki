@@ -25,7 +25,6 @@ show_on_serverlist | Boolean | True | If your server is verified, this shows it 
 sm_debug | Boolean | False | Print more verbose debug messages for debugging
 sm_server_name | String | **Dynamic** | server name in a separate option, defaults to the value of server_name (You'd use server_name if you don't want variables showing up in your server name when ServerMod isn't working)
 sm_tracking | Boolean | True | Appends the ServerMod version to your server name, this is for tracking how many servers are running ServerMod
-~~master_server_to_contact~~ | String | https://hubertmoszka.pl/authenticator.php | The master server to push data to, this is used for private server lists **(DEPRICATED, USE "secondary_servers_to_contact")**
 secondary_servers_to_contact | List | **Empty** | The master servers to push data to, this is used for private server lists
 start_round_timer | Seconds | 20 | The amount of time before the round auto-starts (when queueing for a round)
 sm_floating_items_everyone | Boolean | False | Make everyone's items float when they're dropped (includes items spawned on the map in the beginning)
