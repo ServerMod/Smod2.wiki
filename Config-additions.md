@@ -129,9 +129,12 @@ Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
 scp914_teleport_players | Boolean | True | Moves players in SCP-914's input area to the output area
 scp914_keep_health | Boolean | True | Keep the same health when a player moves from SCP-914's input area to the output area and the class is changed
-scp914_<rough/coarse/1_to_1/fine/very_fine>_change_class | RDictionary | **Empty** | Changes a player's class from the first specified class to the second specified class when they're teleported to SCP-914's output area
-scp914_in_<rough/coarse/1_to_1/fine/very_fine>_damage | RDictionary | **Empty** | Damages a player by the second specified value when the class matches the first specified value before their class is changed
-scp914_out_<rough/coarse/1_to_1/fine/very_fine>_damage | RDictionary | **Empty** | Damages a player by the second specified value when the class matches the first specified value after their class is changed and if they're in the output area
+scp914_<rough/coarse/1_to_1/fine/
+very_fine>_change_class | RDictionary | **Empty** | Changes a player's class from the first specified class to the second specified class when they're teleported to SCP-914's output area
+scp914_in_<rough/coarse/1_to_1/
+fine/very_fine>_damage | RDictionary | **Empty** | Damages a player by the second specified value when the class matches the first specified value before their class is changed
+scp914_out_<rough/coarse/1_to_1/
+fine/very_fine>_damage | RDictionary | **Empty** | Damages a player by the second specified value when the class matches the first specified value after their class is changed and if they're in the output area
 
 ### Pocket Dimension Options
 Config Option | Value Type | Default Value | Description
