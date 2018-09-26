@@ -1,3 +1,5 @@
+These are added to the normal game config just like vanilla config entries.
+
 **Type Info:**
 - `Boolean`: True or False value
 - `Integer`: A number without decimals
