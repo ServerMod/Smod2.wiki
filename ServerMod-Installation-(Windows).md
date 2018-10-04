@@ -23,7 +23,9 @@ steamcmd +login anonymous +force_install_dir "../" +app_update 786920 -beta beta
 ::steamcmd +login "username" "password" +force_install_dir "../" +app_update 700330 -beta beta validate +quit
 
 :: If there are errors or it doesn't download the server correctly, remove +quit from the line and run it again.
-:: This will make SteamCMD stay open after the update has finished and show you any errors that have occurred.
+:: This will make SteamCMD stay open after the update has finished and show you any errors that have occurred. If you want the window to close after it's done remove pause below:
+
+PAUSE
 ```
 
 4. Save the file and run it. If you made no changes to the above script it will now install the SCP:SL server and ServerMod + MultiAdmin in the `scpserver` folder (or whatever you named it) and then close automatically when done.
