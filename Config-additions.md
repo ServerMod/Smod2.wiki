@@ -21,7 +21,7 @@ These are added to the normal game config just like vanilla config entries.
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | :------:
 allow_incompatible | Boolean | False | Allow the server to run an incompatible version of ServerMod
-**auto_round_restart_time** | Seconds | 10 | The time before the next round starts when a round ends
+auto_round_restart_time | Seconds | 10 | The time before the next round starts when a round ends
 server_frame_rate | Integer | 60 | The framerate that a server runs at
 hide_from_public_list | Boolean | False | If your server is verified, this hides it on the server list
 sm_debug | Boolean | False | Print more verbose debug messages for debugging
