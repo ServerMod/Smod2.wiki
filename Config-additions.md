@@ -23,7 +23,7 @@ Config Option | Value Type | Default Value | Description
 allow_incompatible | Boolean | False | Allow the server to run an incompatible version of ServerMod
 **auto_round_restart_time** | Seconds | 10 | The time before the next round starts when a round ends
 server_frame_rate | Integer | 60 | The framerate that a server runs at
-show_on_serverlist | Boolean | True | If your server is verified, this shows it on the server list
+hide_from_public_list | Boolean | False | If your server is verified, this hides it on the server list
 sm_debug | Boolean | False | Print more verbose debug messages for debugging
 sm_server_name | String | **Dynamic** | server name in a separate option, defaults to the value of server_name (You'd use server_name if you don't want variables showing up in your server name when ServerMod isn't working)
 sm_tracking | Boolean | True | Appends the ServerMod version to your server name, this is for tracking how many servers are running ServerMod
