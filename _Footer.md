@@ -1,0 +1,1 @@
+<b>[GER] <color=##33cccc>Kubicon</color> <color=#990000>Gaming</color> #1[<color=#FF0000>FF=ON</color>] $full_player_count</b>
