@@ -3,6 +3,7 @@
 * **Installation:**
     * **[Windows](https://github.com/Grover-c13/Smod2/wiki/ServerMod-Installation-(Windows))**
     * **[Linux](https://github.com/Grover-c13/Smod2/wiki/ServerMod-Installation-(Linux))**
+* **[What's MultiAdmin?](https://github.com/Grover-c13/MultiAdmin#multiadmin)**
 
 * **[ServerMod config additions](https://github.com/Grover-c13/Smod2/wiki/Config-additions)**
 
