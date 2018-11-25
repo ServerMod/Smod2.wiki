@@ -35,6 +35,8 @@ start_round_minimum_players | Integer | 2 | Minimum playercount for starting the
 window_health | Float | 30.0 | Sets the HP of breakable windows. If the amount is less than zero, windows can't be broken.
 set_role_ignore_lite | Boolean | false | Allow you to spawn before round start
 disable_commander_mtf_disarm | Boolean | false | Enables/Disables commander handcuffing on other mtf
+ci_can_cuff_class_d | Boolean | true | Chaos Insurgency can handcuff class D
+mtf_can_cuff_researchers | Boolean | true |  NinteTailedFoxes can handcuff scientists
 manual_end_only | Boolean | false | Will make the round only end when you use some kind of command to end it yourself. **This should only be used when you know what you're doing**
 
 ### Administration / Gameplay
