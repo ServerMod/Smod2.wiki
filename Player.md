@@ -42,7 +42,7 @@
 * `void` [Player.SetRank(string color = "", string text = "", string group = "")](https://github.com/Grover-c13/Smod2/wiki/Player.SetRank)
 * `void` [Player.Teleport(Vector pos, bool unstuck = false)](https://github.com/Grover-c13/Smod2/wiki/Player.Teleport)
 * `void` [Player.ThrowGrenade(ItemType grenadeType, bool isCustomDirection, Vector direction, bool isEnvironmentallyTriggered, Vector position, bool isCustomForce, float throwForce, bool slowThrow = false)](https://github.com/Grover-c13/Smod2/wiki/Player.ThrowGrenade)
-* `bool` [CallSetRoleEven](https://github.com/Grover-c13/Smod2/wiki/Player.CallSetRoleEven)
+* `bool` [Player.CallSetRoleEven](https://github.com/Grover-c13/Smod2/wiki/Player.CallSetRoleEven)
 * `string` [Player.IpAddress](https://github.com/Grover-c13/Smod2/wiki/Player.IpAddress)
 * `string` [Player.Name](https://github.com/Grover-c13/Smod2/wiki/Player.Name)
 * `bool` [Player.OverwatchMode](https://github.com/Grover-c13/Smod2/wiki/Player.OverwatchMode)
