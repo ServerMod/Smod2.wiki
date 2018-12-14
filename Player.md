@@ -37,6 +37,17 @@
 * `Vector` [Player.GetRotation()](https://github.com/Grover-c13/Smod2/wiki/Player.GetRotation)
 * `UserGroup` [Player.GetUserGroup()](https://github.com/Grover-c13/Smod2/wiki/Player.GetUserGroup)
 
+## Setting
+* `void` [Player.SetAmmo(AmmoType type, int amount)](https://github.com/Grover-c13/Smod2/wiki/Player.SetAmmo)
+* `void` [Player.SetCurrentItem(ItemType type)](https://github.com/Grover-c13/Smod2/wiki/Player.SetCurrentItem)
+* `void` [Player.SetCurrentItemIndex(int index)](https://github.com/Grover-c13/Smod2/wiki/Player.SetCurrentItemIndex)
+* `void` [Player.SetGhostMode(bool ghostMode, bool visibleToSpec = true, bool visibleWhenTalking = true)](https://github.com/Grover-c13/Smod2/wiki/Player.SetGhostMode)
+* `void` [Player.SetGodmode(bool godmode)](https://github.com/Grover-c13/Smod2/wiki/Player.SetGodmode)
+* `void` [Player.SetHealth(int amount, DamageType type = DamageType.NUKE)](https://github.com/Grover-c13/Smod2/wiki/Player.SetHealth)
+* `void` [Player.SetNickname(string nick)](https://github.com/Grover-c13/Smod2/wiki/Player.SetNickname)
+* `void` [Player.SetRadioBattery(int battery)](https://github.com/Grover-c13/Smod2/wiki/Player.SetRadioBattery)
+* `void` [Player.SetRank(string color = "", string text = "", string group = "")](https://github.com/Grover-c13/Smod2/wiki/Player.SetRank)
+
 ## Properties
 * `string` [Player.IpAddress](https://github.com/Grover-c13/Smod2/wiki/Player.IpAddress)
 * `string` [Player.Name](https://github.com/Grover-c13/Smod2/wiki/Player.Name)
