@@ -38,6 +38,7 @@ disable_commander_mtf_disarm | Boolean | false | Enables/Disables commander hand
 ci_can_cuff_class_d | Boolean | true | Chaos Insurgency can handcuff class D
 mtf_can_cuff_researchers | Boolean | true |  NinteTailedFoxes can handcuff scientists
 manual_end_only | Boolean | false | Will make the round only end when you use some kind of command to end it yourself. **This should only be used when you know what you're doing**
+disable_ban_bypass | Boolean | false | Will allow you to ban members from Global Moderation team. Zabszk might get angry if you do this, so use at your own risk.
 
 ### Administration / Gameplay
 Config Option | Value Type | Default Value | Description
