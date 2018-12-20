@@ -174,7 +174,7 @@ ntfc_hp | Integer | 150 | Sets the starting HP for NTF Commanders
 facilityguard_hp | Integer | 100 | Sets the starting HP for Facility Guards
 force_disable_enable | Boolean | False | Overrides game's default class ban value with chosen values **(USE OF THIS IS NOT RECOMMENDED)**
 scp049_disable | Boolean | False | Disables SCP-049
-scp079_disable | Boolean | True | Disables SCP-079
+scp079_disable | Boolean | False | Disables SCP-079
 scp096_disable | Boolean | False | Disables SCP-096
 scp106_disable | Boolean | False | Disables SCP-106
 scp173_disable | Boolean | False | Disables SCP-173
@@ -191,6 +191,7 @@ scp939_53_amount | Integer | 1 | Max amount of SCP-939-53 that can be spawned in
 scp939_89_amount | Integer | 1 | Max amount of SCP-939-89 (Or SCP-939-109 as on the forceclass tab) that can be spawned in randomly
 scp_healing_duration | Seconds | -1 | Heal SCPs who haven't moved and got hurt in a specified amount of time
 scp_healing_health | Integer | 100 | The amount of HP that SCPs will recover
+always_spawn_079 | Boolean | False | This will make 079 have a 100% chance to spawn as the second SCP, unless banned.
 
 ### Default Items
 Config Option | Value Type | Default Value | Description
