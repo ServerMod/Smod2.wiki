@@ -61,6 +61,7 @@ nuke_cleanup | Boolean | False | Deletes all items underground after the nuke go
 scp106_lure_amount | Integer | 1 | The amount of lures required to contain SCP-106
 scp106_lure_team | List | 1,2,3,4,6 | Teams that will be killed and counted as a sacrifice for the Femur Breaker
 tesla_triggerable_team | List | 0,1,2,3,4,6 | Teams that can trigger tesla gates
+sm_enable_ghostmode | Boolean | False | Allows you to set certain players to be invisible to others. Somewhat buggy so use at your own risk
 
 ### Badge system
 Config Option | Value Type | Default Value | Description
