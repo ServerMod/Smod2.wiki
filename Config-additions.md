@@ -51,9 +51,9 @@ filler_team_id | Integer | 4 | If the team spawn queue is shorter than the max p
 item_cleanup | Seconds | -1 | Cleans up items after the specified amount of time
 ragdoll_cleanup | Seconds | -1 | Cleans up ragdolls after the specified amount of time
 nickname_filter | List | **Empty** | Automatically kicks anyone who's nickname contains anything in this list
-remove_item_loot | RList | **Empty** | Removes all instances of the specified item ID from all lockers
-replace_item_loot | RDictionary | **Empty** | Replaces all instances of the specified item ID from all lockers with the second specified item ID
-add_item_loot | RList | **Empty** | Adds the specified item ID to all lockers' loot
+~~remove_item_loot~~ | RList | **Empty** | Removes all instances of the specified item ID from all lockers **(Deprecated since the Locker update)**
+~~replace_item_loot~~ | RDictionary | **Empty** | Replaces all instances of the specified item ID from all lockers with the second specified item ID **(Deprecated since the Locker update)**
+~~add_item_loot~~ | RList | **Empty** | Adds the specified item ID to all lockers' loot **(Deprecated since the Locker update)**
 **scp_grenade_multiplier** | Float | 1.0 | The multiplier for the amount of damage grenades do to SCPs
 **human_grenade_multiplier** | Float | 0.7 | The multiplier for the amount of damage grenades do to humans
 disable_blood_on_screen | Boolean | False | Disable the blood effect on player's screen
@@ -66,7 +66,7 @@ sm_enable_ghostmode | Boolean | False | Allows you to set certain players to be 
 ### Badge system
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
-~~disable_badges~~ | Boolean | False | If true, admins will not have the admin badge on your server. **(DEPRICATED, use `ROLENAME_hidden: true` in remote admin config instead and enable hide_global_badges for global badges)**
+~~disable_badges~~ | Boolean | False | If true, admins will not have the admin badge on your server. **(DEPRECATED, use `ROLENAME_hidden: true` in remote admin config instead and enable hide_global_badges for global badges)**
 hide_global_badges | Boolean | False | This will hide all global badges by default and prevent people from reenabling them on your server. Although it is hidden, it is not *DISABLED* and as such, they maintain access to RA panel according to settings in your RA config.
 disable_global_badges | Boolean | False | This will disable all global badge functionality. **As this includes Global Ban team, enabling this will cause your server to get delisted as it breaks the Verified Server agreement. _Only enable this if your server isn't Verified_**
 hide_management_badges_by_default | Boolean | False | This will hide **Management** global badges when they join your server. They can reenable them with `gtag` in console
@@ -80,13 +80,13 @@ block_gtag_patreon_badges | Boolean | False | This will prevent **Patreon & Even
 #### Reserved Slots
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
-~~dedicated_slots~~ | Integer | **Number of IPs in** `Reserved Slots.txt` | The number of slots above the maximum to reserve for certain players **(REQUIRES RESTART)** **(Depricated, use "reserved_slots" instead)**
+~~dedicated_slots~~ | Integer | **Number of IPs in** `Reserved Slots.txt` | The number of slots above the maximum to reserve for certain players **(REQUIRES RESTART)** **(Deprecated, use "reserved_slots" instead)**
 **reserved_slots** | Integer | **Number of IPs in** `Reserved Slots.txt` | The number of slots above the maximum to reserve for certain players **(REQUIRES RESTART)**
-~~dedicated_slot_location~~ | String | \[appdata\]/SCP Secret Laboratory | The directory that the Reserved Slots file should be **(Depricated, use "reserved_slots_location" instead)**
-~~dedicated_slot_file_name~~ | String | Reserved Slots.txt | The file name to use for the Reserved Slots file **(Depricated, use "reserved_slots_file_name" instead)**
+~~dedicated_slot_location~~ | String | \[appdata\]/SCP Secret Laboratory | The directory that the Reserved Slots file should be **(Deprecated, use "reserved_slots_location" instead)**
+~~dedicated_slot_file_name~~ | String | Reserved Slots.txt | The file name to use for the Reserved Slots file **(Deprecated, use "reserved_slots_file_name" instead)**
 **reserved_slots_location** | String | \[appdata\]/SCP Secret Laboratory | The directory that the Reserved Slots file should be
 **reserved_slots_file_name** | String | Reserved Slots.txt | The file name to use for the Reserved Slots file
-~~dedicated_slot_ips~~ | List | **Empty** | A list of the IPs of players to allow into the reserved slots **(Depricated, use "Reserved Slots.txt" instead, scroll down for the usage)**
+~~dedicated_slot_ips~~ | List | **Empty** | A list of the IPs of players to allow into the reserved slots **(Deprecated, use "Reserved Slots.txt" instead, scroll down for the usage)**
 **reserved_slots_simulate_full** | Boolean | False | For debugging, this simulates the server being full, so only players with reserved slots can **(Do not enable this if you don't know what you're doing)**
 **reserved_slots_comment_symbol** | String | // | The comment symbol to prefer out of the available options, you can also set a custom one if you'd like, the default available symbols are "//" and "#"
 
