@@ -80,31 +80,31 @@ block_gtag_patreon_badges | Boolean | False | This will prevent **Patreon & Even
 #### Reserved Slots
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
-~~dedicated_slots~~ | Integer | **Number of IPs in** `Reserved Slots.txt` | The number of slots above the maximum to reserve for certain players **(REQUIRES RESTART)** **(Deprecated, use "reserved_slots" instead)**
-**reserved_slots** | Integer | **Number of IPs in** `Reserved Slots.txt` | The number of slots above the maximum to reserve for certain players **(REQUIRES RESTART)**
+~~dedicated_slots~~ | Integer | **Number of IPs in** `ReservedSlots.txt` | The number of slots above the maximum to reserve for certain players **(REQUIRES RESTART)** **(Deprecated, use "reserved_slots" instead)**
+**reserved_slots** | Integer | **Number of IPs in** `ReservedSlots.txt` | The number of slots above the maximum to reserve for certain players **(REQUIRES RESTART)**
 ~~dedicated_slot_location~~ | String | \[appdata\]/SCP Secret Laboratory | The directory that the Reserved Slots file should be **(Deprecated, use "reserved_slots_location" instead)**
-~~dedicated_slot_file_name~~ | String | Reserved Slots.txt | The file name to use for the Reserved Slots file **(Deprecated, use "reserved_slots_file_name" instead)**
+~~dedicated_slot_file_name~~ | String | ReservedSlots.txt | The file name to use for the Reserved Slots file **(Deprecated, use "reserved_slots_file_name" instead)**
 **reserved_slots_location** | String | \[appdata\]/SCP Secret Laboratory | The directory that the Reserved Slots file should be
-**reserved_slots_file_name** | String | Reserved Slots.txt | The file name to use for the Reserved Slots file
-~~dedicated_slot_ips~~ | List | **Empty** | A list of the IPs of players to allow into the reserved slots **(Deprecated, use "Reserved Slots.txt" instead, scroll down for the usage)**
+**reserved_slots_file_name** | String | ReservedSlots.txt | The file name to use for the Reserved Slots file
+~~dedicated_slot_ips~~ | List | **Empty** | A list of the IPs of players to allow into the reserved slots **(Deprecated, use "ReservedSlots.txt" instead, scroll down for the usage)**
 **reserved_slots_simulate_full** | Boolean | False | For debugging, this simulates the server being full, so only players with reserved slots can **(Do not enable this if you don't know what you're doing)**
-**reserved_slots_comment_symbol** | String | // | The comment symbol to prefer out of the available options, you can also set a custom one if you'd like, the default available symbols are "//" and "#"
+**reserved_slots_comment_symbol** | String | # | The comment symbol to prefer out of the available options, you can also set a custom one if you'd like, the default available symbols are "#" and "//"
 
 How to use the new Reserved Slots:
-In the new "Reserved Slots.txt" file in the SCP AppData location, you put one SteamID or IP per line, and you can end each line with a comment using "//". If you want to use both an IP and SteamID, you put the IP, a semicolon (";"), then the SteamID
+In the new "ReservedSlots.txt" file in the SCP AppData location, you put one SteamID or IP per line, and you can end each line with a comment using "#". If you want to use both an IP and SteamID, you put the IP, a semicolon (";"), then the SteamID
 
-Everything following and including the "//" is optional
+Everything following and including the "#" is optional
 
 Update as of ServerMod 3.1.6:
 As of now, formatting will be less enforced, there can now be empty lines, commented out lines, and multiple comment symbols
 
-For comment symbols, the current default is "//" or "#", you can add your own using the `reserved_slots_comment_symbol` config option
+For comment symbols, the current default is "#" or "//", you can add your own using the `reserved_slots_comment_symbol` config option
 
 Example Usage:
 ```
-1.1.1.1 // IP
-11111111111111111 // SteamID64 (Automatically fetches IP)
-127.0.0.1;22222222222222222 // IP and SteamID64 (Automatically updates IP)
+1.1.1.1 # IP
+11111111111111111 # SteamID64 (Automatically fetches IP)
+127.0.0.1;22222222222222222 # IP and SteamID64 (Automatically updates IP)
 127.0.0.1;22222222222222222
 127.0.0.1;11111111111111111
 ```
