@@ -168,7 +168,7 @@ scp939_53_hp | Integer | 2200 | Sets the starting HP for SCP-939-53
 scp939_89_hp | Integer | 2200 | Sets the starting HP for SCP-939-89 (Or SCP-939-109 as on the forceclass tab)
 classd_hp | Integer | 100 | Sets the starting HP for Class Ds
 scientist_hp | Integer | 100 | Sets the starting HP for Scientists
-ci_hp | Integer | 100 | Sets the starting HP for Chaos Insurgency
+ci_hp | Integer | 120 | Sets the starting HP for Chaos Insurgency
 ntfg_hp | Integer | 100 | Sets the starting HP for NTF Guards
 ntfscientist_hp | Integer | 120 | Sets the starting HP for NTF Scientists
 ntfl_hp | Integer | 120 | Sets the starting HP for NTF Lieutenants
