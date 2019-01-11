@@ -62,6 +62,10 @@ scp106_lure_amount | Integer | 1 | The amount of lures required to contain SCP-1
 scp106_lure_team | List | 1,2,3,4,6 | Teams that will be killed and counted as a sacrifice for the Femur Breaker
 tesla_triggerable_team | List | 0,1,2,3,4,6 | Teams that can trigger tesla gates
 sm_enable_ghostmode | Boolean | False | Allows you to set certain players to be invisible to others. Somewhat buggy so use at your own risk
+package_config_debug | Boolean | False | Print config debug messages in a single message rather than a separate message for each config entry. Should make server messages catch up faster as the queue isn't filled with the configs.
+sort_config_debug | Boolean | False | Print the config entries alphabetically sorted by the config key.
+reduce_ammo_on_reload | Boolean | True | Players lose ammo when reloading their weapons. Disabling this essentially gives infinite ammo.
+disable_dropping_empty_boxes | Boolean | False | Prevents empty ammo boxes from being created. Should probably enable this.
 
 ### Badge system
 Config Option | Value Type | Default Value | Description
