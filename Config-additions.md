@@ -72,6 +72,8 @@ disable_dropping_empty_boxes | Boolean | False | Prevents empty ammo boxes from 
 unlimited_radio_battery | Boolean | False | Makes radio not use up battery when used, effectively giving them an unlimited battery.
 
 ### Anticheat
+Config Option | Value Type | Default Value | Description
+--- | :---: | :---: | ---
 antifly_enable | Boolean | True | Enables Antifly anticheat
 ~~antifly_kill_player~~ | Boolean | False | Kills players that trigger Antifly detection **(DEPRECATED, use antifly_code_<1,2,3>_kill_player  instead)**
 disable_antifly_logging | Boolean | False | Disables all antifly logging.
