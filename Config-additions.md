@@ -216,7 +216,7 @@ max_blink_time | Float | 3.5 | SCP-173's blink time is picked randomly in the ra
 939_damage_multiplier | Float | 1 | Multiplies the amount of damage 939 deals with a bite. At the time of writing it deals random damage between 50 and 80 by default.
 zombie_damage_multiplier | Float | 1 | Multiplies the amount of damage 049-2 deals with a swing. At the time of writing it deals 60 damage by default.
 scp096_ignored_role | Int List | Empty | List of ClassIDs that'll be ignored for 096's rage mechanic.
-scp173_ignored_role | Int List | Empty | List of ClassIDs that'll be ignored for 173's movement prevention.
+scp173_ignored_role | Int List | Empty | List of ClassIDs that'll be ignored for 173's movement prevention. **There is a clientside check as well. Unless the clientside is altered too (which ServerMod can't do), this will do nothing**
 
 ### Default Items
 Config Option | Value Type | Default Value | Description
