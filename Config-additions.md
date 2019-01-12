@@ -40,6 +40,8 @@ mtf_can_cuff_researchers | Boolean | true |  NinteTailedFoxes can handcuff scien
 manual_end_only | Boolean | false | Will make the round only end when you use some kind of command to end it yourself. **This should only be used when you know what you're doing**
 disable_ban_bypass | Boolean | false | Will allow you to ban members from Global Moderation team. Zabszk might get angry if you do this, so use at your own risk.
 **player_list_title** | String | Empty | Allows you to display a title exclusive to the playerlist, rather than it simply using the servername.
+seconds_until_force_restart | Integer | -1 | Makes the round restart after this amount of time has passed. Written in seconds. When set to -1, it's disabled.
+
 
 ### Administration / Gameplay
 Config Option | Value Type | Default Value | Description
@@ -49,6 +51,7 @@ server_command_whitelist | List | **Empty** | A list of SteamID64s for the users
 bypass_server_command_whitelist | Boolean | False | Allows anybody with access to text based Remote Admin to run console commands
 filler_team_id | Integer | 4 | If the team spawn queue is shorter than the max player count, this team number will be used for the rest of the players when they spawn
 item_cleanup | Seconds | -1 | Cleans up items after the specified amount of time
+cleanup_ignored_items | Integer List | Empty | List of item IDs that are ignored from item_cleanup.
 ragdoll_cleanup | Seconds | -1 | Cleans up ragdolls after the specified amount of time
 nickname_filter | List | **Empty** | Automatically kicks anyone who's nickname contains anything in this list
 ~~remove_item_loot~~ | RList | **Empty** | Removes all instances of the specified item ID from all lockers **(Deprecated since the Locker update)**
@@ -66,6 +69,15 @@ package_config_debug | Boolean | False | Print config debug messages in a single
 sort_config_debug | Boolean | False | Print the config entries alphabetically sorted by the config key.
 reduce_ammo_on_reload | Boolean | True | Players lose ammo when reloading their weapons. Disabling this essentially gives infinite ammo.
 disable_dropping_empty_boxes | Boolean | False | Prevents empty ammo boxes from being created. Should probably enable this.
+unlimited_radio_battery | Boolean | False | Makes radio not use up battery when used, effectively giving them an unlimited battery.
+
+### Anticheat
+antifly_enable | Boolean | True | Enables Antifly anticheat
+~~antifly_kill_player~~ | Boolean | False | Kills players that trigger Antifly detection **(DEPRECATED, use antifly_code_<1,2,3>_kill_player  instead)**
+disable_antifly_logging | Boolean | False | Disables all antifly logging.
+antifly_code_<1,2,3>_log | Boolean | True | Logs messages about the antifly triggering of that specific code to the server console.
+antifly_code_<1,2,3>_kill_player | Boolean | True | Kills players who trigger antifly detection of that specific code.
+allowed_speed_multiplier | Float | 1.3 | Determines how much faster players can move compared to their maximum movement speed before they're considered to be cheating. This has to be higher than 1 as there's no lag compensation in place.
 
 ### Badge system
 Config Option | Value Type | Default Value | Description
@@ -122,8 +134,7 @@ teleport_unstuck_protection | Boolean | True | Prevent players from getting stuc
 ~~last_movement_timeout~~ | Seconds | 30 | After this amount of time without a player sending any movement, they will be kicked (still sends movement if they're standing still, so this isn't anti-afk)
 ~~rejected_movement_limit~~ | Integer | -1 | The amount of movements detected by the anti-cheat as invalid before a player is kicked, the detection count increases per invalid movement and decreases per valid movement
 ~~sm_onplayerjoin_tries_timeout~~ | Integer | 50 | The amount of tries before the OnPlayerJoin event gives up on executing for a player (to prevent it constantly running if a player disconnects before it's run)
-antifly_enable | Boolean | True | Whether enable AntiFly
-antifly_kill_player | Boolean | False | Whether AntiFly kills players
+
 
 ### Warhead Options
 Config Option | Value Type | Default Value | Description
@@ -198,6 +209,11 @@ scp939_89_amount | Integer | 1 | Max amount of SCP-939-89 (Or SCP-939-109 as on 
 scp_healing_duration | Seconds | -1 | Heal SCPs who haven't moved and got hurt in a specified amount of time
 scp_healing_health | Integer | 100 | The amount of HP that SCPs will recover
 always_spawn_079 | Boolean | False | This will make 079 have a 100% chance to spawn within the first two SCPs, unless banned.
+min_blink_time | Float | 2.5 | SCP-173's blink time is picked randomly in the range between these two values.
+max_blink_time | Float | 3.5 | SCP-173's blink time is picked randomly in the range between these two values.
+939_damage_multiplier | Float | 1 | Multiplies the amount of damage 939 deals with a bite. At the time of writing it deals random damage between 50 and 80 by default.
+zombie_damage_multiplier | Float | 1 | Multiplies the amount of damage 049-2 deals with a swing. At the time of writing it deals 60 damage by default.
+scp096_ignored_role | Int List | Empty | List of ClassIDs that'll be ignored for 096's rage mechanic.
 
 ### Default Items
 Config Option | Value Type | Default Value | Description
