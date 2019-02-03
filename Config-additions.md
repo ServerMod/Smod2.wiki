@@ -218,6 +218,7 @@ max_blink_time | Float | 3.5 | SCP-173's blink time is picked randomly in the ra
 zombie_damage_multiplier | Float | 1 | Multiplies the amount of damage 049-2 deals with a swing. At the time of writing it deals 60 damage by default.
 scp096_ignored_role | Int List | Empty | List of ClassIDs that'll be ignored for 096's rage mechanic.
 scp173_ignored_role | Int List | Empty | List of ClassIDs that'll be ignored for 173's movement prevention. **There is a clientside check as well. Unless the clientside is altered too (which ServerMod can't do), this will do nothing**
+scp173_blackout_light_check | Boolean | True | When true, SCP-173 will be unable to move when a flashlight is being shined at them during a blackout (the lights out in a room), note that this is somewhat buggy since the check is client-side, so there is no visual blinking and SCP-173 will not teleport but will be able to move during the invisible blinks
 
 ### Default Items
 Config Option | Value Type | Default Value | Description
