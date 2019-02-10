@@ -30,6 +30,8 @@
 * DISARMER = 27
 * DROPPED_7 = 28
 * DROPPED_9 = 29
+* USP = 30
+
 # KnobSetting
 * ROUGH = 0
 * COARSE = 1
