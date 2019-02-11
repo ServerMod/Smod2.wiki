@@ -147,7 +147,7 @@ COM15, P90 (Type 2)
 * SCP_939_89 = 17
 
 # ZoneType
-* UNDEFINED = 0,
+* UNDEFINED = 0
 * LCZ = 1
 * HCZ = 2
 * ENTRANCE = 3
