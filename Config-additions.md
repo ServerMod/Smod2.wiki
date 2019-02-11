@@ -154,9 +154,10 @@ decontamination_time | Minutes | 11.74 | The time before LCZ is locked and decon
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
 generator_duration | Seconds | 120 | The time for a generator to power up fully.
+generator_keycard_perm | List | ARMORY_LVL_3 | The keycard permissions that can open generator doors.
 generator_insert_teams | List | 0,1,2,3,4,5,6 | The teams allowed to insert tablets into generators.
 generator_eject_teams | List | 0,1,2,3,4,5,6 | The teams allowed to eject tablets from generators.
-
+generator_unlock_teams | List | 0,1,2,3,4,5,6 | The teams allowed to unlock generator doors (given that they have the proper keycard).
 
 ### SCP-914 Options
 Config Option | Value Type | Default Value | Description
