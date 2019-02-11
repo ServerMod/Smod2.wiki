@@ -150,6 +150,14 @@ Config Option | Value Type | Default Value | Description
 **disable_decontamination** | Boolean | False | Enables / Disables Light Containment Zone decontamination
 decontamination_time | Minutes | 11.74 | The time before LCZ is locked and decontaminated
 
+### Generator Options
+Config Option | Value Type | Default Value | Description
+--- | :---: | :---: | ---
+generator_duration | Seconds | 120 | The time for a generator to power up fully.
+generator_insert_teams | List | 0,1,2,3,4,5,6 | The teams allowed to insert tablets into generators.
+generator_eject_teams | List | 0,1,2,3,4,5,6 | The teams allowed to eject tablets from generators.
+
+
 ### SCP-914 Options
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
