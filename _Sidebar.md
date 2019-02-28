@@ -7,7 +7,7 @@
 * Commands
 
 ## API Documents
-
+* [Frequently Requested Features](https://github.com/Grover-c13/Smod2/wiki/Frequently-Requested-Features)
 * [API](https://github.com/Grover-c13/Smod2/wiki/API)
     * [Enum Lists](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists)
         * [ItemType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#itemtype)
