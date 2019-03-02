@@ -1,9 +1,9 @@
 *The Map singleton can be accessed from the Server. `Server.Map`*
 
-### Map.WarheadDetonated `bool`
+#### Map.WarheadDetonated `bool`
 Has the warhead been detonated? Cannot be set.
 
-### Map.LCZDecontaminated `bool`
+#### Map.LCZDecontaminated `bool`
 Has Lower Containment been decontaminated? Cannot be set.
 
 #### Map.GetItems(`ItemType` type, `bool` world_only) `List<Item>`
