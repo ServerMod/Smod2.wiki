@@ -3,13 +3,13 @@
 Disconnects the connection. This disconnects the underlying `NetworkConnection` object represented by the Connection object.
 
 ## Getting
-#### `static` Connection.GetConnections(`string` filter)
-Gets all the connections connected to the server.  
+#### Connection.GetConnections(`string` filter)
+Static method. Gets all the connections connected to the server.  
 >Parameters:  
 
-| Type | Name | Description |
-| --- | --- | --- |
-| string | filter | Filters the list by ip |  
+| Type | Name | Default | Description |
+| --- | --- | --- | --- |
+| string | filter | "" | Filters the list by ip |  
 >Returns: `List<Connection>`
 
 ## Properties
