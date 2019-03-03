@@ -1,11 +1,18 @@
 ## Methods
-#### Connection.Disconnect() `void`
+#### Connection.Disconnect()
 Disconnects the connection. This disconnects the underlying `NetworkConnection` object represented by the Connection object.
 
 ## Getting
-#### `static` Connection.GetConnections(`string` filter = "") `List<Connection>`
-Gets all the connections connected to the server.
+#### `static` Connection.GetConnections(`string` filter)
+Gets all the connections connected to the server.  
+>Parameters:  
+
+| Type | Name | Description |
+| --- | --- | --- |
+| string | filter | Filters the list by ip |  
+>Returns: `List<Connection>`
 
 ## Properties
-#### Connection.IpAddress `string`
+#### Connection.IpAddress
 Gets the address associated with this Connection object. Read only.
+>Field Value: `string`
