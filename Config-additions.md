@@ -70,6 +70,7 @@ sort_config_debug | Boolean | False | Print the config entries alphabetically so
 reduce_ammo_on_reload | Boolean | True | Players lose ammo when reloading their weapons. Disabling this essentially gives infinite ammo.
 disable_dropping_empty_boxes | Boolean | False | Prevents empty ammo boxes from being created. Should probably enable this.
 unlimited_radio_battery | Boolean | False | Makes radio not use up battery when used, effectively giving them an unlimited battery.
+disable_handcuff_event | Boolean | True | Prevents the handcuff event from firing, as there's issues with it. Reenable the event at your own risk
 
 ### Anticheat
 Config Option | Value Type | Default Value | Description
