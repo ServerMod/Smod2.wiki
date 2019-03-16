@@ -209,12 +209,12 @@ It's good practice to keep methods `private` in order to discourage other plugin
 
 ### Export Example
 ```cs
-[EventPipe("courtney.example.plugin.Echo", // The event ID. The event ID consists of: plugin ID + "." + event name
+[PipeEvent("courtney.example.plugin.Echo", // The event ID. The event ID consists of: plugin ID + "." + event name
            "courtney.example.plugin" // More plugin IDs can be added here to whitelist plugins to run specific events.
            )]
 private void OnEcho(string text) => Info("Example plugin says: " + text);
 
-[EventPipe("plugin.id.CacheCheck")]
+[PipeEvent("plugin.id.CacheCheck")]
 private void OnCacheCheck(string[] hashedIds, bool[] downloadFull)
 {
   if (downloadFull[0]) return;
