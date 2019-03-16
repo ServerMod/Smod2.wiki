@@ -8,6 +8,8 @@
 
 ## API Documents
 * [Frequently Requested Features](https://github.com/Grover-c13/Smod2/wiki/Frequently-Requested-Features)
+* [Piping](https://github.com/Grover-c13/Smod2/wiki/Piping)
+* [Option Attributes](https://github.com/Grover-c13/Smod2/wiki/Option-Attributes)
 * [API](https://github.com/Grover-c13/Smod2/wiki/API)
     * [Enum Lists](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists)
         * [ItemType](https://github.com/Grover-c13/Smod2/wiki/Enum-Lists#itemtype)
