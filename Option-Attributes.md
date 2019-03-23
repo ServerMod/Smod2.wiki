@@ -77,13 +77,20 @@ public class OptionTester : Plugin
     ...
 
     // Just like above, all of these can be set in the constructor, but it is less readable.
-    // Note that unlike the above, all of these will be placed in "sm_translations/OptionTester.txt" (because the file is the name of the type) instead of the usual config_gameplay.txt.
+    /*
+     * Note that unlike the above, all of these will be placed in
+     * "sm_translations/OptionTester.txt" (because the file is nameof(OptionTester)) 
+     * instead of the usual config_gameplay.txt.
+     */
 
-    // Registers lang "credits_command_output" with a default of "{0} made this!".
+    // Registers lang "command_credits_output" with a default of "{0} made this!".
     [LangOption]
-    public readonly string creditsCommandOutput = "{0} made this!";
+    public readonly string commandCreditsOutput = "{0} made this!";
 
-    // Registers lang "config_lang_debug_format" with a default of "The truth is, the config string was \"{0}\" from the start."
+    /*
+     * Registers lang "config_lang_debug_format" with a default of 
+     * "The truth is, the config string was \"{0}\" from the start."
+     */
     [LangOption("config_lang_debug_format")]
     public readonly string debugConfigFormatter = "The truth is, the config string was \"{0}\" from the start.";
 
