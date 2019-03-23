@@ -11,7 +11,7 @@ All exports
 - do not have to be public.
 
 All imports
-- have types that are backwards names of the exports (e.g. `FieldPipe` export: swapping `Field` and `Pipe` makes `PipeField` import).  
+- have types that are backwards names of the exports (e.g. `PipeField` export: swapping `Pipe` and `Field` makes `FieldPipe` import).  
 - have a generic type for convenience purposes. These generics also support implicit casting, so in some cases the generics can be used just like their original type.
 - do not care about if the field is readonly (the field that the `PipeLink` marks).
 
