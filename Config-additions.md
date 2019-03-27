@@ -11,6 +11,8 @@ These are added to the normal game config just like vanilla config entries.
 
 **R Types**: If there is an R in front of the type such as `RDictionary` or `RList` you can use a random value in it. A random value is defined by having "{}", items listed like "weight%value" where if you don't put a weight it defaults to a weight of 1, separated by "|", for example: `RList: {1%1|2%7|6},3,6,{15%3|2|45%2}` `RDictionary: {6%1:1|2%1:6|2%1:8|1:10|2%1:13}`
 
+**Choice Config Keys**: There are some configs that have sections with "<" and ">" surrounding it, this denotes a part of the config key to choose from multiple options which are listed inside the "<>", for example: `scp914_<rough/coarse/1_to_1/fine/very_fine>_change_class`, you'd choose one of the options listed inside, for example, if you wanted to set this config option for when SCP-914 is set to rough, you'd use the key `scp914_rough_change_class`.
+
 **Styling info:**
 
 ~~Crossed out~~ config options are removed, unless otherwise specified in the description.
