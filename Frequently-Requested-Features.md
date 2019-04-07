@@ -10,6 +10,9 @@ Player speed is not synced outside of SCP-939 code and thus cannot be changed un
 ## SCP-049 Recall (Resurrection) Speed
 Resurrection speed is a function of the the 049's current health divided by the max health of 049. Max health is another variable not synced to the client so the resurrection speed cannot be changed. This is also the reason why setting `scp049_maxhp` lower than the default causes problems, as the client thinks the max HP is the default and tries to resurrect faster than it should.
 
+## SCPs Talking to Humans (also applies to intercom)
+There's a clientside check whenever the client receives a voice packet to make sure that a human does not receive a voice packet from an SCP. This makes it impossible to change unless the client is altered, so it is not being added to ServerMod.
+
 ## Miscellaneous Prefab (Object) Spawning
 Prefabs are only able to be spawned in if they (1) have a `NetworkIdentity` component and (2) are registered to the `NetworkManager`. Most prefabs in SCP:SL have a `NetworkIdentity` because it is a multiplayer-only game, but many are not registered. The only prefabs currently registered are:
 * Player
