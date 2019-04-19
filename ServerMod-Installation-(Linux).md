@@ -1,8 +1,10 @@
 ## SteamCMD:
 
-1. Install SteamCMD, either by package manager (for instance `sudo apt-get install steamcmd`), or by downloading it manually by following the instructions of the Linux section [here](https://developer.valvesoftware.com/wiki/SteamCMD).
+1. Install Mono, follow the guide [here](https://www.mono-project.com/download/stable/#download-lin) and then install the `mono-complete` package.
 
-2. Create a new file and name it `update.sh` and put the following text into it:
+2. Install SteamCMD, either by package manager, for instance `sudo apt-get install steamcmd` (Recommended if possible), or by downloading it manually by following the instructions of the Linux section [here](https://developer.valvesoftware.com/wiki/SteamCMD).
+
+3. Create a new file and name it `update.sh` and put the following text into it:
 ```bash
 # !/bin/bash
 
