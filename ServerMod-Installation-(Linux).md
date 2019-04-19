@@ -1,6 +1,6 @@
 ## SteamCMD:
 
-1. Install Mono, follow the guide [here](https://www.mono-project.com/download/stable/#download-lin) and then install the `mono-complete` package.
+1. Install Mono, add the mono repository as described [here](https://www.mono-project.com/download/stable/#download-lin) and then install the `mono-complete` package.
 
 2. Install SteamCMD, either by package manager, for instance `sudo apt-get install steamcmd` (Recommended if possible), or by downloading it manually by following the instructions of the Linux section [here](https://developer.valvesoftware.com/wiki/SteamCMD).
 
