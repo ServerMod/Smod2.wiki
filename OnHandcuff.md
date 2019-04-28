@@ -2,7 +2,7 @@
 Called when a player handcuffs/releases another player
 
 # Handler
-IEventHandlerHandcuff
+IEventHandlerHandcuffed
 
 # Inputs/Outputs
 * [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
