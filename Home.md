@@ -9,7 +9,7 @@
 
 * **[Server name variables](https://github.com/Grover-c13/Smod2/wiki/Server-Name-Variables)**
 
-* **Commands**
+* **[Commands](https://github.com/Grover-c13/Smod2/wiki/Commands)**
 
 ## Developer Resources
 
