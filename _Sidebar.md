@@ -4,7 +4,7 @@
     * [Linux](https://github.com/Grover-c13/Smod2/wiki/ServerMod-Installation-(Linux))
 * [Config](https://github.com/Grover-c13/Smod2/wiki/Config-additions)
 * [Server Name Variables](https://github.com/Grover-c13/Smod2/wiki/Server-Name-Variables)
-* Commands
+* [Commands](https://github.com/Grover-c13/Smod2/wiki/Commands)
 
 ## API Documents
 * [Frequently Requested Features](https://github.com/Grover-c13/Smod2/wiki/Frequently-Requested-Features)
