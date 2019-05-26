@@ -63,8 +63,6 @@ nickname_filter | List | **Empty** | Automatically kicks anyone who's nickname c
 **human_grenade_multiplier** | Float | 0.7 | The multiplier for the amount of damage grenades do to humans
 disable_blood_on_screen | Boolean | False | Disable the blood effect on player's screen
 nuke_cleanup | Boolean | False | Deletes all items underground after the nuke goes off
-scp106_lure_amount | Integer | 1 | The amount of lures required to contain SCP-106
-scp106_lure_team | List | 1,2,3,4,6 | Teams that will be killed and counted as a sacrifice for the Femur Breaker
 tesla_triggerable_team | List | 0,1,2,3,4,6 | Teams that can trigger tesla gates
 sm_enable_ghostmode | Boolean | False | Allows you to set certain players to be invisible to others. Somewhat buggy so use at your own risk
 package_config_debug | Boolean | False | Print config debug messages in a single message rather than a separate message for each config entry. Should make server messages catch up faster as the queue isn't filled with the configs.
@@ -72,7 +70,13 @@ sort_config_debug | Boolean | False | Print the config entries alphabetically so
 reduce_ammo_on_reload | Boolean | True | Players lose ammo when reloading their weapons. Disabling this essentially gives infinite ammo.
 disable_dropping_empty_boxes | Boolean | False | Prevents empty ammo boxes from being created. Should probably enable this.
 unlimited_radio_battery | Boolean | False | Makes radio not use up battery when used, effectively giving them an unlimited battery.
-disable_handcuff_event | Boolean | True | Prevents the handcuff event from firing, as there's issues with it. Reenable the event at your own risk
+disable_handcuff_event | Boolean | True | Prevents the handcuff event from firing, as there's issues with it. Re-enable the event at your own risk
+sm_write_defaults | Boolean | False | Enables ServerMod config validator, which will save all requested config variables to config file.
+sm_write_exact_defaults | Boolean | False | Changes SMod config validator to write exact defaults, rather than simply `default`. This will mean if SMod changes default values, your server will not automatically change to those new default values (unless of course manually changed), unlike `default`
+random_scp_chances | RList | Empty | This dictates the odds of each SCP. Don't use this for 049_2 or 079, as 049_2 is always banned (I think) and 079 uses a different spawning system. Example is `{4%0|2%3|2%5|1%9|1%16|1%17}`
+random_scp_attempts | Integer | 0 | This dictates how many times it attempts to find a random option according to `random_scp_chances` that isn't banned or full. If you go past the attempt count, it'll use the default type instead. (Zero or below disables `random_scp_chances`).
+player_headshot_damage_multiplier | Float | 4 | This multiplies the amount of damage done by a headshot on a human player.
+player_legshot_damage_multiplier | Float | 0.5 | This multiplies the amount of damage done by a leg shot on a human player.
 
 ### Anticheat
 Config Option | Value Type | Default Value | Description
@@ -83,6 +87,17 @@ disable_antifly_logging | Boolean | False | Disables all antifly logging.
 antifly_code_<1,2,3>_log | Boolean | True | Logs messages about the antifly triggering of that specific code to the server console.
 antifly_code_<1,2,3>_kill_player | Boolean | True | Kills players who trigger antifly detection of that specific code.
 allowed_speed_multiplier | Float | 1.3 | Determines how much faster players can move compared to their maximum movement speed before they're considered to be cheating. This has to be higher than 1 as there's no lag compensation in place.
+enable_broadcast_logging | Boolean | True | Disabling this will prevent the [BROADCAST FROM SERVER] messages from being logged in the server console. Personal Broadcasts will still be logged. This changes nothing for the messages in client consoles.
+
+### C.A.S.S.I.E. Options
+cassie_generator_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement.
+cassie_respawn_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement.
+cassie_scp_death_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement. 
+cassie_scp_tesla_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement. 
+cassie_scp_warhead_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement. 
+cassie_scp_decont_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement. 
+cassie_079_overcharge_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement. 
+cassie_079_containment_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement. 
 
 ### Badge system
 Config Option | Value Type | Default Value | Description
@@ -223,7 +238,7 @@ scp939_53_amount | Integer | 1 | Max amount of SCP-939-53 that can be spawned in
 scp939_89_amount | Integer | 1 | Max amount of SCP-939-89 (Or SCP-939-109 as on the forceclass tab) that can be spawned in randomly
 scp_healing_duration | Seconds | -1 | Heal SCPs who haven't moved and got hurt in a specified amount of time
 scp_healing_health | Integer | 100 | The amount of HP that SCPs will recover
-always_spawn_079 | Boolean | False | This will make 079 have a 100% chance to spawn within the first two SCPs, unless banned.
+~~always_spawn_079~~ | Boolean | False | This will make 079 have a 100% chance to spawn within the first two SCPs, unless banned. **(Deprecated, use `always_spawn_079_after` instead)**
 min_blink_time | Float | 2.5 | SCP-173's blink time is picked randomly in the range between these two values.
 max_blink_time | Float | 3.5 | SCP-173's blink time is picked randomly in the range between these two values.
 939_damage_multiplier | Float | 1 | Multiplies the amount of damage 939 deals with a bite. At the time of writing it deals random damage between 50 and 80 by default.
@@ -231,6 +246,19 @@ zombie_damage_multiplier | Float | 1 | Multiplies the amount of damage 049-2 dea
 scp096_ignored_role | Int List | Empty | List of ClassIDs that'll be ignored for 096's rage mechanic.
 scp173_ignored_role | Int List | Empty | List of ClassIDs that'll be ignored for 173's movement prevention. **There is a clientside check as well. Unless the clientside is altered too (which ServerMod can't do), this will do nothing**
 scp173_blackout_light_check | Boolean | True | When true, SCP-173 will be unable to move when a flashlight is being shined at them during a blackout (the lights out in a room), note that this is somewhat buggy since the check is client-side, so there is no visual blinking and SCP-173 will not teleport but will be able to move during the invisible blinks
+scp106_lure_amount | Integer | 1 | The amount of lures required to contain SCP-106
+scp106_lure_team | List | 1,2,3,4,6 | Teams that will be killed and counted as a sacrifice for the Femur Breaker
+scp096_rage_increase_mode | String | "default" | This allows you to set 4 new ways of handling 096's rage increase. `watchermultiplied` will increase the rage by amount of players watching 096, instead of all players currently on the server. `notmultiplied` will not multiply the rage increase at all. optimized should be a more performant version of default (exits the loop as soon as a watcher is found). `optimizednotmultiplied` should be a more performant version of `notmultiplied`.
+096_deduct_multiplier | Float | 0.08 | This is a multiplier used to detract from 096's rage value. Changing this will change how long 096 rages.
+096_looking_multiplier | Float | Dunno | This is a multiplier used for increasing 096's rage value when someone looks at him. Changing this will change how long it takes until 096 rages.
+096_rage_cooldown | Float | 20 | This is the time after raging until 096 can start charging his rage again.
+096_watcherbased_rage_gain_multiplier | Float | 1 | This is exclusively for the `watchermultiplied` 096 rage type. This is an additional multiplier for how fast 096's rage value increases when players look at him. This is added because by default, this is significantly faster (default uses all players on server rather than of all players looking at 096)
+096_trigger_range | Float | 20 | This determines how far away a player can be from 096 while still charging up his rage meter.
+scp173_max_looking_distance | Float | 250 | This determines from how far away you can be considered to be looking at 173.
+always_spawn_079_after | Int List | Empty | The game will check all entries in this list to see if there's currently that many SCPs spawned, and if so it will force the current SCP spawn to be 079.
+always_spawn_after_exclude_079 | Boolean | False | Based on this, the current 079 count will be subtracted from the current SCP count when used for `always_spawn_079_after` checks. 
+scp106_damage_multiplier | Float | 0.1 | This multiplies the damage of a shot anywhere on SCP-106.
+
 
 ### Default Items
 Config Option | Value Type | Default Value | Description
