@@ -249,9 +249,9 @@ scp173_blackout_light_check | Boolean | True | When true, SCP-173 will be unable
 scp106_lure_amount | Integer | 1 | The amount of lures required to contain SCP-106
 scp106_lure_team | List | 1,2,3,4,6 | Teams that will be killed and counted as a sacrifice for the Femur Breaker
 scp096_rage_increase_mode | String | "default" | This allows you to set 4 new ways of handling 096's rage increase. `watchermultiplied` will increase the rage by amount of players watching 096, instead of all players currently on the server. `notmultiplied` will not multiply the rage increase at all. optimized should be a more performant version of default (exits the loop as soon as a watcher is found). `optimizednotmultiplied` should be a more performant version of `notmultiplied`.
-096_deduct_multiplier | Float | 0.08 | This is a multiplier used to detract from 096's rage value. Changing this will change how long 096 rages.
-096_looking_multiplier | Float | Dunno | This is a multiplier used for increasing 096's rage value when someone looks at him. Changing this will change how long it takes until 096 rages.
-096_rage_cooldown | Float | 20 | This is the time after raging until 096 can start charging his rage again.
+096_deduct_multiplier | Float | 0.07 | This is a multiplier used to detract from 096's rage value. Changing this will change how long 096 rages.
+096_looking_multiplier | Float | 0.5 | This is a multiplier used for increasing 096's rage value when someone looks at him. Changing this will change how long it takes until 096 rages.
+096_rage_cooldown | Float | 10 | This is the time after raging until 096 can start charging his rage again.
 096_watcherbased_rage_gain_multiplier | Float | 1 | This is exclusively for the `watchermultiplied` 096 rage type. This is an additional multiplier for how fast 096's rage value increases when players look at him. This is added because by default, this is significantly faster (default uses all players on server rather than of all players looking at 096)
 096_trigger_range | Float | 20 | This determines how far away a player can be from 096 while still charging up his rage meter.
 scp173_max_looking_distance | Float | 250 | This determines from how far away you can be considered to be looking at 173.
