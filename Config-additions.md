@@ -43,7 +43,7 @@ manual_end_only | Boolean | false | Will make the round only end when you use so
 disable_ban_bypass | Boolean | false | Will allow you to ban members from Global Moderation team. Zabszk might get angry if you do this, so use at your own risk. **Your server will not appear on the public list if you do this.**
 **player_list_title** | String | Empty | Allows you to display a title exclusive to the playerlist, rather than it simply using the servername.
 seconds_until_force_restart | Integer | -1 | Makes the round restart after this amount of time has passed. Written in seconds. When set to -1, it's disabled.
-
+enable_broadcast_logging | Boolean | True | Disabling this will prevent the [BROADCAST FROM SERVER] messages from being logged in the server console. Personal Broadcasts will still be logged. This changes nothing for the messages in client consoles.
 
 ### Administration / Gameplay
 Config Option | Value Type | Default Value | Description
@@ -87,7 +87,6 @@ disable_antifly_logging | Boolean | False | Disables all antifly logging.
 antifly_code_<1,2,3>_log | Boolean | True | Logs messages about the antifly triggering of that specific code to the server console.
 antifly_code_<1,2,3>_kill_player | Boolean | True | Kills players who trigger antifly detection of that specific code.
 allowed_speed_multiplier | Float | 1.3 | Determines how much faster players can move compared to their maximum movement speed before they're considered to be cheating. This has to be higher than 1 as there's no lag compensation in place.
-enable_broadcast_logging | Boolean | True | Disabling this will prevent the [BROADCAST FROM SERVER] messages from being logged in the server console. Personal Broadcasts will still be logged. This changes nothing for the messages in client consoles.
 
 ### C.A.S.S.I.E. Options
 Config Option | Value Type | Default Value | Description
