@@ -90,6 +90,8 @@ allowed_speed_multiplier | Float | 1.3 | Determines how much faster players can 
 enable_broadcast_logging | Boolean | True | Disabling this will prevent the [BROADCAST FROM SERVER] messages from being logged in the server console. Personal Broadcasts will still be logged. This changes nothing for the messages in client consoles.
 
 ### C.A.S.S.I.E. Options
+Config Option | Value Type | Default Value | Description
+--- | :---: | :---: | :------:
 cassie_generator_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement.
 cassie_respawn_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement.
 cassie_scp_death_announcements | Boolean | True | Whether or not to play this type of C.A.S.S.I.E. announcement. 
