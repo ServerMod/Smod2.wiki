@@ -44,7 +44,6 @@
 * `void` [Player.SetGhostMode(bool ghostMode, bool visibleToSpec = true, bool visibleWhenTalking = true)](https://github.com/Grover-c13/Smod2/wiki/Player.SetGhostMode)
 * `void` [Player.SetGodmode(bool godmode)](https://github.com/Grover-c13/Smod2/wiki/Player.SetGodmode)
 * `void` [Player.SetHealth(int amount, DamageType type = DamageType.NUKE)](https://github.com/Grover-c13/Smod2/wiki/Player.SetHealth)
-* `void` [Player.SetNickname(string nick)](https://github.com/Grover-c13/Smod2/wiki/Player.SetNickname)
 * `void` [Player.SetRadioBattery(int battery)](https://github.com/Grover-c13/Smod2/wiki/Player.SetRadioBattery)
 * `void` [Player.SetRank(string color = "", string text = "", string group = "")](https://github.com/Grover-c13/Smod2/wiki/Player.SetRank)
 
