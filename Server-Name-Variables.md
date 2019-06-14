@@ -24,6 +24,9 @@
 - `$scientists_counter` - $scientists_escape/$scientist_start.
 - `$scp_kills` - number of people killed by scps.
 - `$warhead_detonated` - prints ☢ WARHEAD DETONATED ☢ if its gone off.
+- `$grenade_kills` - number of grenade kills
+- `$ntf_alive` - number of MTF alive
+- `$ci_alive` - number of CI alive
 
 ## Example:
 
