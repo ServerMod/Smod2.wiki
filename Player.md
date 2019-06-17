@@ -18,7 +18,7 @@
 * `void` [Player.SendConsoleMessage(string message, string color = "green")](https://github.com/Grover-c13/Smod2/wiki/Player.SendConsoleMessage)
 * `void` [Player.Teleport(Vector pos, bool unstuck = false)](https://github.com/Grover-c13/Smod2/wiki/Player.Teleport)
 * `void` [Player.ThrowGrenade(ItemType grenadeType, bool isCustomDirection, Vector direction, bool isEnvironmentallyTriggered, Vector position, bool isCustomForce, float throwForce, bool slowThrow = false)](https://github.com/Grover-c13/Smod2/wiki/Player.ThrowGrenade)
-
+* `void` [Player.PersonalBroadcast(int showTime, string Message, bool isMonospace)](https://github.com/Grover-c13/Smod2/wiki/Player.PersonalBroadcast)
 ## Getting
 * `Vector` [Player.Get106Portal()](https://github.com/Grover-c13/Smod2/wiki/Player.Get106Portal)
 * `int` [Player.GetAmmo(AmmoType type)](https://github.com/Grover-c13/Smod2/wiki/Player.GetAmmo)
