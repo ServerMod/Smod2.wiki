@@ -219,6 +219,7 @@ ntfg_hp | Integer | 100 | Sets the starting HP for NTF Guards
 ntfscientist_hp | Integer | 120 | Sets the starting HP for NTF Scientists
 ntfl_hp | Integer | 120 | Sets the starting HP for NTF Lieutenants
 ntfc_hp | Integer | 150 | Sets the starting HP for NTF Commanders
+tutorial_hp | Integer | 100 | Sets the starting HP for Tutorial class
 facilityguard_hp | Integer | 100 | Sets the starting HP for Facility Guards
 force_disable_enable | Boolean | False | Overrides game's default class ban value with chosen values **(USE OF THIS IS NOT RECOMMENDED)**
 scp049_disable | Boolean | False | Disables SCP-049
