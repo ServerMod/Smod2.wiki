@@ -77,6 +77,7 @@ random_scp_chances | RList | Empty | This dictates the odds of each SCP. Don't u
 random_scp_attempts | Integer | 0 | This dictates how many times it attempts to find a random option according to `random_scp_chances` that isn't banned or full. If you go past the attempt count, it'll use the default type instead. (Zero or below disables `random_scp_chances`).
 player_headshot_damage_multiplier | Float | 4 | This multiplies the amount of damage done by a headshot on a human player.
 player_legshot_damage_multiplier | Float | 0.5 | This multiplies the amount of damage done by a leg shot on a human player.
+lift_move_duration | Float | 5 | Changes the amount of time it takes between the doors closing and opening when using an elevator.
 
 ### Anticheat
 Config Option | Value Type | Default Value | Description
@@ -87,6 +88,7 @@ disable_antifly_logging | Boolean | False | Disables all antifly logging.
 antifly_code_<1,2,3>_log | Boolean | True | Logs messages about the antifly triggering of that specific code to the server console.
 antifly_code_<1,2,3>_kill_player | Boolean | True | Kills players who trigger antifly detection of that specific code.
 allowed_speed_multiplier | Float | 1.3 | Determines how much faster players can move compared to their maximum movement speed before they're considered to be cheating. This has to be higher than 1 as there's no lag compensation in place.
+anticheat_waiting_for_players | Boolean | True | Prevents accessing interactables during Waiting for Players period.
 
 ### C.A.S.S.I.E. Options
 Config Option | Value Type | Default Value | Description
