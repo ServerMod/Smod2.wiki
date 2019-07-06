@@ -1,6 +1,6 @@
 ## Door.Destroyed
 
-### Gets or sets the door opening
+### Gets or sets the destruction of the door
 
 | Method | Opportunity
 | --- | ---
