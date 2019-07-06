@@ -1,6 +1,6 @@
 ## Door.Open
 
-### The parameter of the door, which can be
+### Gets or sets the door opening
 
 | Method | Opportunity
 | --- | ---
