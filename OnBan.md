@@ -5,23 +5,25 @@ Called when a player is banned
 IEventHandlerBan
 
 # Inputs/Outputs
-* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) player { get; set; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; set; }
 
 The player who is banned
 
-* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) admin { get; set; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Admin { get; set; }
 
 The admin who bans the player
 
-* `int` duration { get; set; }
+**The object can be `null` if the event is not raised from the player, but from a plugin or console**
+
+* `int` Duration { get; set; }
 
 The duration of the ban
 
-* `string` reason { get; set; }
+* `string` Reason { get; set; }
 
 The reason of the ban
 
-* `string` result { get; set; }
+* `string` Result { get; set; }
 
 The result of the ban
 
