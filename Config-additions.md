@@ -93,12 +93,11 @@ anticheat_waiting_for_players | Boolean | True | Prevents accessing interactable
 ### Automatron
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
-automatron_sample_count | Int | 5 | Amount of ticks gathered data stay.
-automatron_allowed_observed_ticks | Int | 5 | Amount of ticks of speedhacking until ban. Most of the time should stay equal 
-to `automatron_sample_count`.
-automatron_bantime | Int | 1440 | Ban time to use for other ban time variables which are to `-1`.
-automatron_bantime_observed_speed | Int | 5 |Amount of minutes to ban for speedhacking.
-automatron_bantime_nickname | Int | 5 | Amount of minutes to ban for players using a cheat client's modified names used to identify fellow cheaters.
+automatron_sample_count | Integer | 5 | Amount of ticks gathered data stay.
+automatron_allowed_observed_ticks | Integer | 5 | Amount of ticks of speedhacking until ban. Most of the time should stay equal to `automatron_sample_count`.
+automatron_bantime | Integer | 1440 | Ban time to use for other ban time variables which are to `-1`.
+automatron_bantime_observed_speed | Integer | 5 |Amount of minutes to ban for speedhacking.
+automatron_bantime_nickname | Integer | 5 | Amount of minutes to ban for players using a cheat client's modified names used to identify fellow cheaters.
 automatron_allowed_observed_speed_multiplier | Float | 1.04f | How much speedhack do you want to allow.
 automatron_ban_observed_speed | Boolean | True | Boolean to check if AUTOMATRON should ban for speedhacking or not.
 
