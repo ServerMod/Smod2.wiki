@@ -5,11 +5,11 @@ Called when a player handcuffs/releases another player
 IEventHandlerHandcuffed
 
 # Inputs/Outputs
-* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Owner { get; }
 
 The player who owns handcuffs
 
-* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Target { get; }
+* [`Player`](https://github.com/Grover-c13/Smod2/wiki/Player) Player { get; }
 
 The target who will be handcuffed/released
 
