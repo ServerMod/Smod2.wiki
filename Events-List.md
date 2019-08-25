@@ -35,7 +35,7 @@
 * [On106CreatePortal](https://github.com/Grover-c13/Smod2/wiki/On106CreatePortal)
 * [On106Teleport](https://github.com/Grover-c13/Smod2/wiki/On106Teleport)
 * [OnElevatorUse](https://github.com/Grover-c13/Smod2/wiki/OnElevatorUse)
-* [OnHandcuff](https://github.com/Grover-c13/Smod2/wiki/OnHandcuff)
+* [OnHandcuffed](https://github.com/Grover-c13/Smod2/wiki/OnHandcuffed)
 # Server Round Events
 * [OnRoundStart](https://github.com/Grover-c13/Smod2/wiki/OnRoundStart)
 * [OnRoundEnd](https://github.com/Grover-c13/Smod2/wiki/OnRoundEnd)
