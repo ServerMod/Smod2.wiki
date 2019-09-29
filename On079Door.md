@@ -1,4 +1,4 @@
-*# Description
+# Description
 Called when SCP-079 interact with door
 # Handler
 IEventHandler079Door
