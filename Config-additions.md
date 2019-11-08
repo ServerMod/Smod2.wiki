@@ -70,7 +70,7 @@ sort_config_debug | Boolean | False | Print the config entries alphabetically so
 reduce_ammo_on_reload | Boolean | True | Players lose ammo when reloading their weapons. Disabling this essentially gives infinite ammo.
 disable_dropping_empty_boxes | Boolean | False | Prevents empty ammo boxes from being created. Should probably enable this.
 unlimited_radio_battery | Boolean | False | Makes radio not use up battery when used, effectively giving them an unlimited battery.
-disable_handcuff_event | Boolean | True | Prevents the handcuff event from firing, as there's issues with it. Re-enable the event at your own risk
+~~disable_handcuff_event~~ | Boolean | True | Prevents the handcuff event from firing, as there's issues with it. Re-enable the event at your own risk. **DEPRECATED:: The event should work properly now.**
 sm_write_defaults | Boolean | False | Enables ServerMod config validator, which will save all requested config variables to config file.
 sm_write_exact_defaults | Boolean | False | Changes SMod config validator to write exact defaults, rather than simply `default`. This will mean if SMod changes default values, your server will not automatically change to those new default values (unless of course manually changed), unlike `default`
 random_scp_chances | RList | Empty | This dictates the odds of each SCP. Don't use this for 049_2 or 079, as 049_2 is always banned (I think) and 079 uses a different spawning system. Example is `{4%0|2%3|2%5|1%9|1%16|1%17}`
@@ -78,6 +78,7 @@ random_scp_attempts | Integer | 0 | This dictates how many times it attempts to 
 player_headshot_damage_multiplier | Float | 4 | This multiplies the amount of damage done by a headshot on a human player.
 player_legshot_damage_multiplier | Float | 0.5 | This multiplies the amount of damage done by a leg shot on a human player.
 lift_move_duration | Float | 5 | Changes the amount of time it takes between the doors closing and opening when using an elevator.
+nuke_operational_during_decon | Boolean | False | Allows players to interact with the nuke during LCZ decontamination
 
 ### Anticheat
 Config Option | Value Type | Default Value | Description
@@ -89,6 +90,8 @@ antifly_code_<1,2,3>_log | Boolean | True | Logs messages about the antifly trig
 antifly_code_<1,2,3>_kill_player | Boolean | True | Kills players who trigger antifly detection of that specific code.
 allowed_speed_multiplier | Float | 1.3 | Determines how much faster players can move compared to their maximum movement speed before they're considered to be cheating. This has to be higher than 1 as there's no lag compensation in place.
 anticheat_waiting_for_players | Boolean | True | Prevents accessing interactables during Waiting for Players period.
+noclip_door_open_time_percentage | Float | 0.667 | Ranges from 0 to 1. This is the amount of time that the anti-noclip ignores player movement through doors as a percentage of the door movement animation where it's open. For the closing animation it's the first part of the animation, and for opening animation, it's the last part of the animation.
+ignore_tutorial_anticheat | Boolean | False | Decides if anticheat checks tutorial class. (Can be used to allow moderators to be ignored for example)
 
 ### Automatron
 Config Option | Value Type | Default Value | Description
@@ -100,6 +103,7 @@ automatron_bantime_observed_speed | Integer | 5 |Amount of minutes to ban for sp
 automatron_bantime_nickname | Integer | 5 | Amount of minutes to ban for players using a cheat client's modified names used to identify fellow cheaters.
 automatron_allowed_observed_speed_multiplier | Float | 1.04f | How much speedhack do you want to allow.
 automatron_ban_observed_speed | Boolean | True | Boolean to check if AUTOMATRON should ban for speedhacking or not.
+automatron_enabled | Boolean | True | Disabling this turns off all automatron functionality, if you simply want to remove bans, change `automatron_ban_observed_speed` instead
 
 ### C.A.S.S.I.E. Options
 Config Option | Value Type | Default Value | Description
@@ -217,7 +221,7 @@ no_scp079_first | Boolean | True | Computer (SCP-079) will never be the first sc
 173_door_starting_cooldown | Seconds | 25 | The time before SCP-173's door can be opened
 maximum_MTF_respawn_amount | Integer | 15 | The maximum amount of MTF that can be respawned in a single respawn wave
 scp049_hp | Integer | 1700 | Sets the starting HP for SCP-049
-scp049-2_hp | Integer | 400 | Sets the starting HP for SCP-049-2
+scp049_2_hp | Integer | 400 | Sets the starting HP for SCP-049-2
 scp079_hp | Integer | 100 | Sets the starting HP for SCP-079
 scp096_hp | Integer | 2000 | Sets the starting HP for SCP-096
 scp106_hp | Integer | 650 | Sets the starting HP for SCP-106
@@ -273,7 +277,11 @@ scp173_max_looking_distance | Float | 250 | This determines from how far away yo
 always_spawn_079_after | Int List | Empty | The game will check all entries in this list to see if there's currently that many SCPs spawned, and if so it will force the current SCP spawn to be 079.
 always_spawn_after_exclude_079 | Boolean | False | Based on this, the current 079 count will be subtracted from the current SCP count when used for `always_spawn_079_after` checks. 
 scp106_damage_multiplier | Float | 0.1 | This multiplies the damage of a shot anywhere on SCP-106.
-
+priority_mtf_respawn_shuffle | Boolean | False | This determines whether or not to shuffle the respawn list of prioritized respawns. With shuffling disabled, those who have been dead longer will have higher ranks.
+mtf_respawn_nukecountdown | Boolean | False | Allows MTF/CI to respawn during nuke countdown.
+mtf_respawn_decontamination | Boolean | False | Allows MTF/CI to respawn during LCZ decontamination.
+ci_allow_post_nuke_respawn | Boolean | False | If set to true, CI can still spawn after nuke goes off.
+096_destroy_locked_doors | Boolean | True | Sets whether 096 can destroy locked doors.
 
 ### Default Items
 Config Option | Value Type | Default Value | Description
