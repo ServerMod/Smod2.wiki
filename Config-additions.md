@@ -96,8 +96,8 @@ ignore_tutorial_anticheat | Boolean | False | Decides if anticheat checks tutori
 ### Automatron
 Config Option | Value Type | Default Value | Description
 --- | :---: | :---: | ---
-automatron_sample_count | Integer | 5 | Amount of ticks gathered data stay.
-automatron_allowed_observed_ticks | Integer | 5 | Amount of ticks of speedhacking until ban. Most of the time should stay equal to `automatron_sample_count`.
+automatron_sample_count | Integer | 6 | Amount of ticks gathered data stay.
+automatron_allowed_observed_ticks | Integer | 6 | Amount of ticks of speedhacking until ban. Most of the time should stay equal to `automatron_sample_count`.
 automatron_bantime | Integer | 1440 | Ban time to use for other ban time variables which are to `-1`.
 automatron_bantime_observed_speed | Integer | 5 |Amount of minutes to ban for speedhacking.
 automatron_bantime_nickname | Integer | 5 | Amount of minutes to ban for players using a cheat client's modified names used to identify fellow cheaters.
