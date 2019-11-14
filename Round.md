@@ -4,5 +4,5 @@
 * void Round.MTFRespawn(bool (is CI))
 * void Round.RestartRound()
 # **Properties**
-int Round.Duration
-RoundStats Round.Stats
+* int Round.Duration
+* RoundStats Round.Stats
