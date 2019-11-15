@@ -1,5 +1,5 @@
 # **Getting**
-* List<Vector> Elevator.GetElevators()
+* List`Vector` Map.GetElevators()
 # **Methods**
 * void Elevator.Use()
 # **Properties**
