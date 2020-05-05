@@ -9,7 +9,7 @@
 :: This script installs an SCP:SL server in the parent folder of the one it is placed in.
 
 :: Default game
-steamcmd +login "username" "password" +force_install_dir "../" +app_update 700330 validate +quit
+steamcmd +login anonymous +force_install_dir "../" +app_update 996560 validate +quit
 
 :: If there are errors or it doesn't download the server correctly, remove +quit from the line and run it again.
 :: This will make SteamCMD stay open after the update has finished and show you any errors that have occurred. If you want the window to close after it's done remove pause below:
