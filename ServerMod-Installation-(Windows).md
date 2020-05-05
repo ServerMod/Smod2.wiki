@@ -1,6 +1,6 @@
 ## Setting up a dedicated server:
 
-1. Create a new directory, name it whatever you wish, for instance "scpserver". Inside of that new directory, make a new directory called "steamcmd".
+1. Create a new directory, name it whatever you wish, for instance `scpserver`. Inside of that new directory, make a new directory called `steamcmd`.
 
 2. Download [SteamCMD](https://developer.valvesoftware.com/wiki/SteamCMD), and extract it in the `steamcmd` folder you just created. Be aware that it will fill the folder with its own files later which is why we made it into it's own subfolder.
 
