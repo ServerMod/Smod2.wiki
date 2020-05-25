@@ -1,4 +1,5 @@
-## Setting up dedicated server:
+# Server tool is temporarily removed. Follow manual instructions at the bottom
+~~## Setting up a dedicated server:~~ 
 
 1. Install Mono, add the mono repository as described [here](https://www.mono-project.com/download/stable/#download-lin) and then install the `mono-complete` package.
 
