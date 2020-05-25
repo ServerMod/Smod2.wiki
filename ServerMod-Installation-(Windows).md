@@ -1,4 +1,5 @@
-## Setting up a dedicated server:
+# Server tool is temporarily removed. Follow manual instructions at the bottom
+~~## Setting up a dedicated server:~~ 
 
 1. Create a new directory, name it whatever you wish, for instance `scpserver`. Inside of that new directory, make a new directory called `steamcmd`.
 
