@@ -77,7 +77,7 @@ random_scp_chances | RList | Empty | This dictates the odds of each SCP. Don't u
 random_scp_attempts | Integer | 0 | This dictates how many times it attempts to find a random option according to `random_scp_chances` that isn't banned or full. If you go past the attempt count, it'll use the default type instead. (Zero or below disables `random_scp_chances`).
 player_headshot_damage_multiplier | Float | 4 | This multiplies the amount of damage done by a headshot on a human player.
 player_legshot_damage_multiplier | Float | 0.5 | This multiplies the amount of damage done by a leg shot on a human player.
-lift_move_duration | Float | 5 | Changes the amount of time it takes between the doors closing and opening when using an elevator.
+~~lift_move_duration~~ | Float | 5 | ~~Changes the amount of time it takes between the doors closing and opening when using an elevator.~~ Removed due to a main game update on how lift duration works.
 nuke_operational_during_decon | Boolean | False | Allows players to interact with the nuke during LCZ decontamination
 
 ### Anticheat
