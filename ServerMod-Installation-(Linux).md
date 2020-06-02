@@ -8,7 +8,7 @@
 ```bash
 # !/bin/bash
 
-steamcmd +login anonymous +force_install_dir /absolute/path/here/ +app_update 996560 validate +quit
+steamcmd +login anonymous +force_install_dir /absolute/path/here/ +app_update 786920 validate +quit
 ```
 
 4. You have to add the path to the folder where you wish to install the server to the script, it has to be an absolute path because SteamCMD changes the working directory to it's own folder when it starts. If you installed SteamCMD manually, you may also have to put the path to it's directory instead of `steamcmd` at the start of the line.
