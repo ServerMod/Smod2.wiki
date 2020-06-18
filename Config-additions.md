@@ -32,7 +32,7 @@ sm_tracking | Boolean | True | Appends the ServerMod version to your server name
 secondary_servers_to_contact | List | **Empty** | The master servers to push data to, this is used for private server lists
 start_round_timer | Seconds | 20 | The amount of time before the round auto-starts (when queueing for a round)
 sm_floating_items_everyone | Boolean | False | Make everyone's items float when they're dropped (includes items spawned on the map in the beginning)
-sm_floating_items_steamids | List | **Empty** | A list of SteamID64s for the players that should have their items float when dropped
+sm_floating_items_userids | List | **Empty** | A list of UserIDs for the players that should have their items float when dropped
 start_round_minimum_players | Integer | 2 | Minimum playercount for starting the countdown before the round starts.
 window_health | Float | 30.0 | Sets the HP of breakable windows. If the amount is less than zero, windows can't be broken.
 set_role_ignore_lite | Boolean | false | Allow you to spawn before round start
