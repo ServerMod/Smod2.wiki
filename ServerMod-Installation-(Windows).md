@@ -19,13 +19,13 @@ PAUSE
 
 4. Save the file and run it. If you made no changes to the above script it will now install the SCP:SL server in the `scpserver` folder (or whatever you named it) and then close automatically when done.
 
-5. Run either `LocalAdmin` or `MultiAdmin` which also comes preinstalled with the ServerMod steam tool.
+5. Run either `LocalAdmin` or `MultiAdmin` (which comes preinstalled with the ServerMod steam tool).
 
 ## Installing ServerMod manually (not needed if you have the steam tool):
 
 **Important:** You cannot run Smod on a server you host from within the game, you have to get a dedicated server.
 
-1. Download Assembly-CSharp.dll and Smod2.dll from the [latest release](https://github.com/Grover-c13/Smod2/releases/latest) or from some other release in the [releases tab](https://github.com/Grover-c13/Smod2/releases).
+1. Download Assembly-CSharp.dll and Smod2.dll from the [latest release](https://github.com/Grover-c13/Smod2/releases/latest) or from some other release in the [releases tab](https://github.com/Grover-c13/Smod2/releases) (or [our Discord](https://discord.gg/8nvmMTr) in the case of prereleases or betas).
 
 2. Navigate to "SCPSL_Data\Managed\" inside of your SCP:SL server folder and place the downloaded Assembly-CSharp.dll and Smod2.dll there.
 
