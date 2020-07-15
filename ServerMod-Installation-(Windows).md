@@ -1,4 +1,4 @@
-## Setting up a dedicated server:
+## Setting up a dedicated server with the ServerMod steam tool:
 
 1. Create a new directory, name it whatever you wish, for instance `scpserver`. Inside of that new directory, make a new directory called `steamcmd`.
 
@@ -18,6 +18,8 @@ PAUSE
 ```
 
 4. Save the file and run it. If you made no changes to the above script it will now install the SCP:SL server in the `scpserver` folder (or whatever you named it) and then close automatically when done.
+
+5. Run either `LocalAdmin` or `MultiAdmin` which also comes preinstalled with the ServerMod steam tool.
 
 ## Installing ServerMod manually (not needed if you have the steam tool):
 
