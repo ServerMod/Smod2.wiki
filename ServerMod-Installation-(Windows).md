@@ -19,7 +19,7 @@ PAUSE
 
 4. Save the file and run it. If you made no changes to the above script it will now install the SCP:SL server in the `scpserver` folder (or whatever you named it) and then close automatically when done.
 
-## Installing Smod:
+## Installing ServerMod manually (not needed if you have the steam tool):
 
 **Important:** You cannot run Smod on a server you host from within the game, you have to get a dedicated server.
 
