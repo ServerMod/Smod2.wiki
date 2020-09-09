@@ -73,7 +73,7 @@ unlimited_radio_battery | Boolean | False | Makes radio not use up battery when 
 ~~disable_handcuff_event~~ | Boolean | True | Prevents the handcuff event from firing, as there's issues with it. Re-enable the event at your own risk. **DEPRECATED:: The event should work properly now.**
 sm_write_defaults | Boolean | False | Enables ServerMod config validator, which will save all requested config variables to config file.
 sm_write_exact_defaults | Boolean | False | Changes SMod config validator to write exact defaults, rather than simply `default`. This will mean if SMod changes default values, your server will not automatically change to those new default values (unless of course manually changed), unlike `default`
-random_scp_chances | RList | Empty | This dictates the odds of each SCP. Don't use this for 049_2 or 079, as 049_2 is always banned (I think) and 079 uses a different spawning system. Example is `{4%0|2%3|2%5|1%9|1%16|1%17}`
+random_scp_chances | RList | Empty | This dictates the odds of each SCP. Don't use this for 049_2 or 079, as 049_2 is always banned (I think) and 079 uses a different spawning system. Example is `{4%0\|2%3\|2%5\|1%9\|1%16\|1%17}`
 random_scp_attempts | Integer | 0 | This dictates how many times it attempts to find a random option according to `random_scp_chances` that isn't banned or full. If you go past the attempt count, it'll use the default type instead. (Zero or below disables `random_scp_chances`).
 player_headshot_damage_multiplier | Float | 4 | This multiplies the amount of damage done by a headshot on a human player.
 player_legshot_damage_multiplier | Float | 0.5 | This multiplies the amount of damage done by a leg shot on a human player.
