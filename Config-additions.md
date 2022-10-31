@@ -69,7 +69,7 @@ package_config_debug | Boolean | False | Print config debug messages in a single
 sort_config_debug | Boolean | False | Print the config entries alphabetically sorted by the config key.
 reduce_ammo_on_reload | Boolean | True | Players lose ammo when reloading their weapons. Disabling this essentially gives infinite ammo.
 disable_dropping_empty_boxes | Boolean | False | Prevents empty ammo boxes from being created. Should probably enable this.
-unlimited_radio_battery | Boolean | False | Makes radio not use up battery when used, effectively giving them an unlimited battery.
+~~unlimited_radio_battery~~ | Boolean | False | Makes radio not use up battery when used, effectively giving them an unlimited battery.
 ~~disable_handcuff_event~~ | Boolean | True | Prevents the handcuff event from firing, as there's issues with it. Re-enable the event at your own risk. **DEPRECATED:: The event should work properly now.**
 sm_write_defaults | Boolean | False | Enables ServerMod config validator, which will save all requested config variables to config file.
 sm_write_exact_defaults | Boolean | False | Changes SMod config validator to write exact defaults, rather than simply `default`. This will mean if SMod changes default values, your server will not automatically change to those new default values (unless of course manually changed), unlike `default`
